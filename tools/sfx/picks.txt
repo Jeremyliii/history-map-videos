@@ -1,0 +1,107 @@
+whoosh|Effective Trailer Whooshes/Titan D|Heavy cinematic trailer whoosh (deep, big pass-by)|0|0
+whoosh|Effective Trailer Whooshes/Action B|Fast trailer action whoosh|0|0
+whoosh|W_a_P_Epic_Whoosh_8|Epic airy whoosh for scene cut|0|0
+whoosh|WHSH_Whoosh Low 07_JSE_TW1|Low, slow transition whoosh|0|0
+whoosh|Colossal Impacts/Woosh Debris|Whoosh with debris tail (map zoom into ruins)|0|0
+whoosh|EFX SD Sliding Whoosh By 15|Long sliding whoosh-by (camera pan across map)|0|0
+whoosh|transition t04 soft 016|Soft short transition swish (subtle cut)|0|0
+whoosh|Swirl Whoosh_HW 42|Swirling whoosh (spinning reveal)|0|0
+impact|Effective Trailer Booms/Boom 005|Trailer boom, deep sub hit|0|0
+impact|Effective Trailer Booms/Boom 036|Trailer boom with long tail|0|0
+impact|EffectiveTrailer_Booms_Vol2_011|Huge trailer boom, long decay (title slam)|0|0
+impact|344 Audio - Epic Impacts Vol. 1/Impact 021|Epic cinematic impact|0|0
+impact|344 Audio - Epic Impacts Vol. 1/Impact 038|Epic cinematic impact, punchy|0|0
+impact|modern_cinematic_impact_boom_003|Modern cinematic impact boom|0|0
+impact|DSGNBoom_Cinematic Hit_MWSFX_CF 05|Cinematic hit with reverb tail|0|0
+impact|Cinematic Horn Braam, Epic, Cinematic, Dark, Instrument, Huge-32|Dark horn BRAAM (Inception-style), for collapse reveals|0|0
+riser|Effective Trailer Risers/Riser 027|Long trailer riser building tension|0|0
+riser|Effective Trailer Risers/Riser 078|Short trailer riser|0|0
+riser|Effective Trailer Risers/Riser 088|Short trailer riser, alt|0|0
+riser|Designed Eerie Wail_JF_Haunted Metal Vol 2_02|Eerie metallic riser (dread)|0|0
+riser|Bluezone-BC0212-rise-001|Cinematic tension rise|0|0
+riser|Effective Trailer Downers/Downer 013|Downer / reverse-riser (deflate after reveal)|0|0
+riser|Transition Braam Slow Dark Creepy|Slow dark creepy braam transition|0|0
+paper_quill|Handwriting_Quill_012|Quill pen writing on paper|0|0
+paper_quill|Handwriting_FountainPen_023|Fountain pen writing|0|0
+paper_quill|Antique Books Slow Page Turns 6|Slow page turns of an antique book|0|20
+paper_quill|Antique Books Flicking Through Pages 11|Flicking through old book pages|0|0
+paper_quill|Paper_Pergament_Pages_Turn_Flip_20|Parchment page flip|0|0
+paper_quill|PM_BA_BOOK_0_29 Book, Open, Paper|Book opening|0|0
+paper_quill|Paper_Rustling_Movement_Handling_50|Paper rustle / handling (scroll unrolling stand-in)|0|0
+paper_quill|Parched,drawing,crisp,paper,notebook,pen,stroke,scribble,short,steady|Pen stroke scribble on crisp paper|0|0
+fire|Designed Fire - Impacts - Large, ignition 03|Large fire ignition impact (city catches fire)|0|0
+fire|Designed Fire - Swooshes - Burst, evolving 34|Fire burst swoosh|0|0
+fire|Designed Fire - Textures - Rumbling, glitch|Rumbling designed fire texture|0|25
+fire|Burning_House_t2_Fire_high_intensity_with_sizzling_and_some_debris|Burning house, high intensity with debris (burning city bed)|5|30
+fire|Burning_House_t4_Fire_low_intensity_with_crackling|Burning house, low intensity crackle|5|30
+fire|sm-fire-firewood-small-03-DPAmono|Small wood fire crackle (torch/campfire)|0|20
+sword_battle|Sword Scrapes Multiple, Battle, Metal, Slash, Draw|Multiple sword draws and scrapes|0|0
+sword_battle|SWORD Hit Metal 02|Sword hitting metal|0|0
+sword_battle|Weapon_Impact_Parry_01|Weapon parry clash|0|0
+sword_battle|SWSH_Sword Slash Impact V2 Assorted 18|Sword slash impact|0|0
+sword_battle|METLFric_Designed Metal Sword Sheath 04|Sword unsheath (designed)|0|0
+sword_battle|WEAPSwrd_Sword Slide Cuts, Metallic, Impact CM4 2|Sword slide cuts, metallic impacts (sequence)|0|20
+sword_battle|EFX EXT GROUP Battle Steady Fighting 03 A|Battle melee, steady fighting group|0|30
+sword_battle|BOW Arrow Hit 05|Arrow hit|0|0
+crowd_army|Battle Cry, Charge, Screams, Army Attacking, Running 1|Army battle cry and charge|0|0
+crowd_army|EFX EXT GROUP Battle Approach 01 A|Army approaching for battle|0|30
+crowd_army|EFX EXT GROUP Battle Cry 03 A|Group battle cry|0|0
+crowd_army|EFX EXT GROUP Marching Puddle Mud 01|Group marching in mud|0|30
+crowd_army|EFX EXT GROUP Unrest Murmur 01 A|Crowd unrest murmur (uprising, famine)|0|30
+crowd_army|EFX EXT GROUP Battle Celebration 02 A|Victory celebration of a crowd/army|0|30
+crowd_army|EFX EXT GROUP Battle End Agony Moans 02 A|Aftermath: wounded moans after battle|0|30
+horses_chariot|G4F SFX06 - HORSES - Galloping outside in sand|Horse galloping on sand|0|25
+horses_chariot|G4F SFX06 - HORSES - Walking on stone 03|Horse walking on stone|0|0
+horses_chariot|G4F SFX06 - HORSES - Whinny distant 01|Distant horse whinny|0|0
+horses_chariot|G4F SFX06 - HORSES - Snort 03|Horse snort|0|0
+horses_chariot|FEETHors_Draft Horse Trot On Concrete 03 STEREO|Draft horse trotting|0|25
+horses_chariot|VEHWagn_Wood Cart Roll On Stone Pavement In Courtyard 03|Wooden cart rolling on stone (chariot/wagon)|0|0
+sea_ships|GS broadside 001|Ship cannon broadside (naval battle)|0|0
+sea_ships|GS projectile splash 004|Projectile splash into sea|0|0
+sea_ships|JSE_Ocean Waves Strong Cliff_09|Strong ocean waves on cliff|0|30
+sea_ships|17 Heavy waves_on rocks_near field_rain 3|Heavy Mediterranean storm waves on rocks|0|30
+sea_ships|JSE_Ocean Waves Gentle Sand_07|Gentle waves on sand (calm sea)|0|30
+sea_ships|DA 03 Dock Ambience_09_ Boat, Berth, Creak, Port_T09|Boat at berth, creaking (harbour)|0|30
+sea_ships|43 Inside boat_rain 2|Inside a boat in rain|0|30
+wind_desert|WEATHER WIND Beach, Strong, Gusty, Storm, Sands & Seaweed|Strong gusty wind with sand (sandstorm)|0|30
+wind_desert|WEATHER WIND Synth, Static Pitch, Evolutive, Low Medium, Howling, Whistling, Eerie|Eerie howling tonal wind|0|30
+wind_desert|Bolivia_Uyuni_Desert_Amb_Ext_14_ST|Real desert ambience (Uyuni, Bolivia)|5|30
+wind_desert|03 Wind_grass_ strong_hurricane blast 3|Strong hurricane-level wind blast|0|30
+wind_desert|Wind, Gusty Behind Rock Bird|Gusty mountain wind behind a rock|0|30
+wind_desert|WINDDsgn_EXT, Eye Of The Storm|Designed storm wind (eye of the storm)|0|30
+earthquake|G4F SFX09 Design - METAL - Earthquake 01|Designed earthquake with metal stress|0|30
+earthquake|Earthquake 3 - Big|Big earthquake rumble|0|30
+earthquake|alien_tripod_debris_rock_collapse_earthquake_rumble_large_005|Rock collapse + earthquake rumble|0|0
+earthquake|building_collapse_debris_falling_rock_rubble_008|Building collapse, falling rubble|0|0
+earthquake|Thunder_Rumble_Deep_Fienup_003|Deep rolling rumble (thunder, works as distant quake)|0|0
+earthquake|Drone_DungeonRumble_01|Low dungeon rumble bed|0|30
+map_ui|Interface Pop High Short|Short high pop (city dot appears)|0|0
+map_ui|Interface Accept Glassy Snap|Glassy snap (label appears)|0|0
+map_ui|Interface Percussion Snap|Percussive snap (marker placed)|0|0
+map_ui|Effective Trailer Pings/Ping 003|Cinematic ping / ding with tail|0|0
+map_ui|Effective Trailer Pings/Ping 020|Cinematic ping, alt|0|0
+map_ui|Woosh Sweep Slide Infographics Basic|Infographic slide sweep (arrow/route draws)|0|0
+map_ui|Placing Pieces on the Board 2|Wooden piece placed on board (army token on map)|0|0
+map_ui|Accent,Interface,UI,Alert,Clean,Metallic,Double,Fast|Clean metallic double UI accent|0|0
+clock_tick|CLOCKTick_Crooked Antique Clock|Antique clock ticking (crooked rhythm)|0|20
+clock_tick|CLOCKTick_InsJ_Clock-03_Ticking_Multi_LOOP|Clock ticking loop|0|0
+clock_tick|CLOCKTick_Antique Pocket Watch Ticking 01|Antique pocket watch ticking|0|20
+clock_tick|Effective Trailer Clocks/Clock 023|Cinematic trailer clock tick (tension)|0|0
+clock_tick|CCTS - 099 - R Clock|Cinematic tension clock element|0|0
+clock_tick|CLOCKChim_Old Wall Clock 1920 Chimes Ringing|Old wall clock chimes|0|30
+stamp_thud|10 Hit Deep Thud|Deep thud hit (stamp / verdict)|0|0
+stamp_thud|IMPACT_LOW_THUD_10|Low thud impact|0|0
+stamp_thud|DSGNImpt_Metal Hit Thud Thump Low Ring Geofon 1|Low metal thud with ring (seal pressed)|0|0
+stamp_thud|PineBlock_8x22x100cm_FaceDropped100cmOntoMDF|Heavy wooden block thud|0|0
+stamp_thud|Bluezone_BC0297_stone_impact_015|Stone impact (stone tablet set down)|0|0
+stamp_thud|PM_RI_Designed_19 Rocks Impact Hit Big LFE Heavy Designed|Heavy designed rock impact with LFE|0|0
+stamp_thud|03 Hit Big Drum|Big drum hit (war drum / emphasis)|0|0
+heartbeat|Heartbeat,Sound Design,Pulse,Throb,Steady,Accelerate,Panic,Fear|Designed heartbeat, steady then accelerating (fear)|0|0
+heartbeat|SW002_Stethoscope_Chest_Heart_Heartbeat_Blood_Flow_A|Real heartbeat through stethoscope|0|25
+drone|Effective Trailer Drones/Drone 007 (A#)|Trailer drone in A#|0|0
+drone|Effective Trailer Drones/Drone 055 (E)|Trailer drone in E|0|0
+drone|Middle Eastern Darkness Drone 1|Middle-Eastern dark drone (ancient Near East mood)|0|30
+drone|Middle Eastern Darkness Forgotton 6|Middle-Eastern "forgotten" ambience|0|30
+drone|Dark Drone Deep Waves Of Darkness|Deep dark drone waves|0|30
+drone|DSGNDron_Mystery Bells_JSE_CD|Mystery bells drone (opener)|0|30
+drone|3maze -  Cinematic Drones/low_drone_001|Low cinematic drone|0|30

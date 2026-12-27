@@ -1,0 +1,58 @@
+[
+ {
+  "name": "world",
+  "src": "basemap/world.webp",
+  "land": "basemap/world.land.webp",
+  "width": 2549,
+  "height": 1568,
+  "bounds": {
+   "x0": 0.522216796875,
+   "y0": 0.34759521484375,
+   "x1": 0.67779541015625,
+   "y1": 0.44329833984375
+  },
+  "zoom": 6
+ },
+ {
+  "name": "eastmed",
+  "src": "basemap/eastmed.webp",
+  "land": "basemap/eastmed.land.webp",
+  "width": 5825,
+  "height": 4184,
+  "bounds": {
+   "x0": 0.5500030517578125,
+   "y0": 0.3674468994140625,
+   "x1": 0.638885498046875,
+   "y1": 0.4312896728515625
+  },
+  "zoom": 8
+ },
+ {
+  "name": "aegean",
+  "src": "basemap/aegean.webp",
+  "land": "basemap/aegean.land.webp",
+  "width": 6189,
+  "height": 3998,
+  "bounds": {
+   "x0": 0.5527801513671875,
+   "y0": 0.36896514892578125,
+   "x1": 0.5999984741210938,
+   "y1": 0.39946746826171875
+  },
+  "zoom": 9
+ },
+ {
+  "name": "levant",
+  "src": "basemap/levant.webp",
+  "land": "basemap/levant.land.webp",
+  "width": 4952,
+  "height": 5994,
+  "bounds": {
+   "x0": 0.5883331298828125,
+   "y0": 0.3871345520019531,
+   "x1": 0.6072235107421875,
+   "y1": 0.4099998474121094
+  },
+  "zoom": 10
+ }
+]

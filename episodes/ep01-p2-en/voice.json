@@ -1,0 +1,19 @@
+{
+ "lang": "en",
+ "engine": "edge",
+ "voice": "en-GB-RyanNeural",
+ "rate": "+5%",
+ "master": "doc",
+ "semis": 0,
+ "wet": 0.06,
+ "quote_voice": "en-GB-ThomasNeural",
+ "quote_rate": "+2%",
+ "quote_semis": -1.0,
+ "quote_wet": 0.22,
+ "gap_line": 0.38,
+ "gap_section": 2.3,
+ "pause_comma": 0.22,
+ "pause_full": 0.42,
+ "pause_inside": 0.06,
+ "music_under": -11
+}

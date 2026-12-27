@@ -1,0 +1,45 @@
+# media (not part of the repo)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+*.pdf
+*.ttf
+*.otf
+# per-episode generated / downloaded data
+episodes/*/out/
+episodes/*/audio/
+episodes/*/illus/
+episodes/*/clips/
+episodes/*/public/clips
+episodes/*/public/illus
+render/public-shared/
+assets/sfx/*/
+assets/music/*.mp3
+assets/basemap/
+data/
+sources/raw/*
+!sources/raw/meta.json
+research/prod/
+research/transcripts/
+# caches / envs
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.before*
+.env
+*.local.json

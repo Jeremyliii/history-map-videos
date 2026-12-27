@@ -1,0 +1,19 @@
+{
+ "name": "eastmed",
+ "bbox": [
+  18.0,
+  24.0,
+  50.0,
+  43.0
+ ],
+ "zoom": 8,
+ "width": 5825,
+ "height": 4184,
+ "bounds": {
+  "x0": 0.5500030517578125,
+  "y0": 0.3674468994140625,
+  "x1": 0.638885498046875,
+  "y1": 0.4312896728515625
+ },
+ "source": "AWS Terrain Tiles (Terrarium) + Natural Earth 10m rivers/lakes"
+}

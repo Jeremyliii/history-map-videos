@@ -1,0 +1,19 @@
+{
+ "name": "world",
+ "bbox": [
+  8.0,
+  20.0,
+  64.0,
+  48.0
+ ],
+ "zoom": 6,
+ "width": 2549,
+ "height": 1568,
+ "bounds": {
+  "x0": 0.522216796875,
+  "y0": 0.34759521484375,
+  "x1": 0.67779541015625,
+  "y1": 0.44329833984375
+ },
+ "source": "AWS Terrain Tiles (Terrarium) + Natural Earth 10m rivers/lakes"
+}

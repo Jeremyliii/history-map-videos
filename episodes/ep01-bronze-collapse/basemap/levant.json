@@ -1,0 +1,19 @@
+{
+ "name": "levant",
+ "bbox": [
+  31.8,
+  30.8,
+  38.6,
+  37.6
+ ],
+ "zoom": 10,
+ "width": 4952,
+ "height": 5994,
+ "bounds": {
+  "x0": 0.5883331298828125,
+  "y0": 0.3871345520019531,
+  "x1": 0.6072235107421875,
+  "y1": 0.4099998474121094
+ },
+ "source": "AWS Terrain Tiles (Terrarium) + Natural Earth 10m rivers/lakes"
+}

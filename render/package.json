@@ -1,0 +1,19 @@
+{
+  "name": "history-maps-render",
+  "private": true,
+  "description": "Remotion renderer for map-animation history episodes (see ../README.md)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.528",
+    "@types/react": "^19.3.0",
+    "d3-interpolate": "^3.0.2",
+    "flubber": "^0.4.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.528",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,1033 @@
+{
+ "duration": 199.701,
+ "lines": [
+  {
+   "id": "L00",
+   "text": "Nobody puts the Hittites on a list of great ancient empires, yet they once grew strong enough to sack Babylon.",
+   "section": "_open",
+   "start": 0.0,
+   "end": 5.372,
+   "chunks": [
+    {
+     "text": "Nobody puts the Hittites",
+     "start": 0.0,
+     "end": 1.162
+    },
+    {
+     "text": "on a list of great ancient empires",
+     "start": 1.162,
+     "end": 3.039
+    },
+    {
+     "text": "yet they once grew strong",
+     "start": 3.039,
+     "end": 4.182
+    },
+    {
+     "text": "enough to sack Babylon",
+     "start": 4.182,
+     "end": 5.372
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "_open"
+    }
+   ]
+  },
+  {
+   "id": "L01",
+   "text": "Three thousand two hundred years ago, more than forty major cities from Greece to Syria burned down within fifty years.",
+   "section": "Fifty Years of Collapse",
+   "start": 7.672,
+   "end": 13.712,
+   "chunks": [
+    {
+     "text": "Three thousand two hundred years ago",
+     "start": 7.672,
+     "end": 9.495
+    },
+    {
+     "text": "more than forty major cities",
+     "start": 9.495,
+     "end": 10.923
+    },
+    {
+     "text": "from Greece to Syria burned",
+     "start": 10.923,
+     "end": 12.221
+    },
+    {
+     "text": "down within fifty years",
+     "start": 12.221,
+     "end": 13.712
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Fifty Years of Collapse"
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "text": "Writing vanished from Greece for four hundred years.",
+   "section": "Fifty Years of Collapse",
+   "start": 14.092,
+   "end": 16.666,
+   "chunks": [
+    {
+     "text": "Writing vanished from Greece",
+     "start": 14.092,
+     "end": 15.345
+    },
+    {
+     "text": "for four hundred years",
+     "start": 15.345,
+     "end": 16.666
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L03",
+   "text": "The Hittite Empire, once equal to Egypt, collapsed completely, and its capital burned to the ground.",
+   "section": "Fifty Years of Collapse",
+   "start": 17.046,
+   "end": 22.257,
+   "chunks": [
+    {
+     "text": "The Hittite Empire",
+     "start": 17.046,
+     "end": 18.063
+    },
+    {
+     "text": "once equal to Egypt",
+     "start": 18.063,
+     "end": 19.29
+    },
+    {
+     "text": "collapsed completely",
+     "start": 19.29,
+     "end": 20.468
+    },
+    {
+     "text": "and its capital burned to the ground",
+     "start": 20.468,
+     "end": 22.257
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L04",
+   "text": "Ships carrying copper and tin stopped coming, so Greeks stripped bronze from temples to forge arrowheads.",
+   "section": "Fifty Years of Collapse",
+   "start": 22.637,
+   "end": 27.628,
+   "chunks": [
+    {
+     "text": "Ships carrying copper",
+     "start": 22.637,
+     "end": 23.584
+    },
+    {
+     "text": "and tin stopped coming",
+     "start": 23.584,
+     "end": 24.798
+    },
+    {
+     "text": "so Greeks stripped bronze",
+     "start": 24.798,
+     "end": 25.902
+    },
+    {
+     "text": "from temples to forge arrowheads",
+     "start": 25.902,
+     "end": 27.628
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L05",
+   "text": "Famine gripped Syria, and families in the cities sold their children for a few sacks of wheat to survive.",
+   "section": "Fifty Years of Collapse",
+   "start": 28.008,
+   "end": 32.93,
+   "chunks": [
+    {
+     "text": "Famine gripped Syria",
+     "start": 28.008,
+     "end": 29.125
+    },
+    {
+     "text": "and families in the cities",
+     "start": 29.125,
+     "end": 30.256
+    },
+    {
+     "text": "sold their children for a few",
+     "start": 30.256,
+     "end": 31.553
+    },
+    {
+     "text": "sacks of wheat to survive",
+     "start": 31.553,
+     "end": 32.93
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L06",
+   "text": "Just decades before the crash, ships loaded and unloaded cargo daily at stone harbors across the eastern Mediterranean.",
+   "section": "Busy Sea Lanes",
+   "start": 35.23,
+   "end": 41.153,
+   "chunks": [
+    {
+     "text": "Just decades before the crash",
+     "start": 35.23,
+     "end": 36.743
+    },
+    {
+     "text": "ships loaded and unloaded cargo",
+     "start": 36.743,
+     "end": 38.374
+    },
+    {
+     "text": "daily at stone harbors across",
+     "start": 38.374,
+     "end": 39.874
+    },
+    {
+     "text": "the eastern Mediterranean",
+     "start": 39.874,
+     "end": 41.153
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Busy Sea Lanes"
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "text": "Copper came from Cyprus, tin arrived from Central Asia, and gold flowed out of Egypt into these waters.",
+   "section": "Busy Sea Lanes",
+   "start": 41.533,
+   "end": 46.891,
+   "chunks": [
+    {
+     "text": "Copper came from Cyprus",
+     "start": 41.533,
+     "end": 42.865
+    },
+    {
+     "text": "tin arrived from Central Asia",
+     "start": 42.865,
+     "end": 44.472
+    },
+    {
+     "text": "and gold flowed out",
+     "start": 44.472,
+     "end": 45.412
+    },
+    {
+     "text": "of Egypt into these waters",
+     "start": 45.412,
+     "end": 46.891
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L08",
+   "text": "Merchant ships carried Lebanese cedar, Canaanite wine jars, and blue glass ingots back and forth between ports.",
+   "section": "Busy Sea Lanes",
+   "start": 47.271,
+   "end": 53.224,
+   "chunks": [
+    {
+     "text": "Merchant ships carried Lebanese cedar",
+     "start": 47.271,
+     "end": 49.172
+    },
+    {
+     "text": "Canaanite wine jars",
+     "start": 49.172,
+     "end": 50.576
+    },
+    {
+     "text": "and blue glass ingots back",
+     "start": 50.576,
+     "end": 51.862
+    },
+    {
+     "text": "and forth between ports",
+     "start": 51.862,
+     "end": 53.224
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L09",
+   "text": "Five great powers—Egypt, the Hittites, Babylon, Assyria, and Mycenae—all relied on these ships and caravans.",
+   "section": "Busy Sea Lanes",
+   "start": 53.604,
+   "end": 60.111,
+   "chunks": [
+    {
+     "text": "Five great powers—Egypt, the Hittites",
+     "start": 53.604,
+     "end": 56.027
+    },
+    {
+     "text": "Babylon, Assyria, and Mycenae—",
+     "start": 56.027,
+     "end": 58.029
+    },
+    {
+     "text": "all relied on these",
+     "start": 58.029,
+     "end": 58.925
+    },
+    {
+     "text": "ships and caravans",
+     "start": 58.925,
+     "end": 60.111
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L10",
+   "text": "Kings traded chariots and gold, addressing each other as \"my brother\" in letters pressed onto clay tablets.",
+   "section": "Busy Sea Lanes",
+   "start": 60.491,
+   "end": 65.773,
+   "chunks": [
+    {
+     "text": "Kings traded chariots and gold",
+     "start": 60.491,
+     "end": 62.133
+    },
+    {
+     "text": "addressing each other as \"my brother\"",
+     "start": 62.133,
+     "end": 63.807
+    },
+    {
+     "text": "in letters pressed onto clay tablets",
+     "start": 63.807,
+     "end": 65.773
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L11",
+   "text": "Starting in 1198 BC, drought struck Anatolia, the Hittite heartland, for three straight years.",
+   "section": "Grain Heading North",
+   "start": 68.073,
+   "end": 73.925,
+   "chunks": [
+    {
+     "text": "Starting in 1198 BC",
+     "start": 68.073,
+     "end": 70.08
+    },
+    {
+     "text": "drought struck Anatolia",
+     "start": 70.08,
+     "end": 71.402
+    },
+    {
+     "text": "the Hittite heartland",
+     "start": 71.402,
+     "end": 72.604
+    },
+    {
+     "text": "for three straight years",
+     "start": 72.604,
+     "end": 73.925
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Grain Heading North"
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "text": "Deep cracks split the earth, wheat withered across the fields, and the royal granaries soon hit bottom.",
+   "section": "Grain Heading North",
+   "start": 74.305,
+   "end": 79.246,
+   "chunks": [
+    {
+     "text": "Deep cracks split the earth",
+     "start": 74.305,
+     "end": 75.651
+    },
+    {
+     "text": "wheat withered across the fields",
+     "start": 75.651,
+     "end": 77.171
+    },
+    {
+     "text": "and the royal granaries",
+     "start": 77.171,
+     "end": 78.433
+    },
+    {
+     "text": "soon hit bottom",
+     "start": 78.433,
+     "end": 79.246
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L13",
+   "text": "The Hittite king sent a messenger south with an urgent clay tablet for Ugarit, his coastal vassal.",
+   "section": "Grain Heading North",
+   "start": 79.626,
+   "end": 84.272,
+   "chunks": [
+    {
+     "text": "The Hittite king sent",
+     "start": 79.626,
+     "end": 80.61
+    },
+    {
+     "text": "a messenger south with an urgent",
+     "start": 80.61,
+     "end": 81.944
+    },
+    {
+     "text": "clay tablet for Ugarit",
+     "start": 81.944,
+     "end": 83.265
+    },
+    {
+     "text": "his coastal vassal",
+     "start": 83.265,
+     "end": 84.272
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L14",
+   "text": "Send ships right away with grain. This is a matter of life and death.",
+   "section": "Grain Heading North",
+   "start": 84.652,
+   "end": 88.324,
+   "chunks": [
+    {
+     "text": "Send ships right away with grain",
+     "start": 84.652,
+     "end": 86.538
+    },
+    {
+     "text": "This is a matter of life and death",
+     "start": 86.538,
+     "end": 88.324
+    }
+   ],
+   "quote": true,
+   "before": []
+  },
+  {
+   "id": "L15",
+   "text": "Ugarit loaded grain ships overnight and sent them north, dispatching its city garrison to aid the Hittites.",
+   "section": "Grain Heading North",
+   "start": 88.704,
+   "end": 93.948,
+   "chunks": [
+    {
+     "text": "Ugarit loaded grain ships",
+     "start": 88.704,
+     "end": 90.051
+    },
+    {
+     "text": "overnight and sent them north",
+     "start": 90.051,
+     "end": 91.529
+    },
+    {
+     "text": "dispatching its city",
+     "start": 91.529,
+     "end": 92.398
+    },
+    {
+     "text": "garrison to aid the Hittites",
+     "start": 92.398,
+     "end": 93.948
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L16",
+   "text": "Soon after the grain fleet sailed, a line of strange warships appeared on the horizon.",
+   "section": "The Port Falls",
+   "start": 96.248,
+   "end": 100.549,
+   "chunks": [
+    {
+     "text": "Soon after the grain fleet sailed",
+     "start": 96.248,
+     "end": 98.151
+    },
+    {
+     "text": "a line of strange warships",
+     "start": 98.151,
+     "end": 99.39
+    },
+    {
+     "text": "appeared on the horizon",
+     "start": 99.39,
+     "end": 100.549
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "The Port Falls"
+    }
+   ]
+  },
+  {
+   "id": "L17",
+   "text": "The king of Ugarit panicked, summoned a scribe that night, and dictated a plea by oil lamp.",
+   "section": "The Port Falls",
+   "start": 100.929,
+   "end": 105.624,
+   "chunks": [
+    {
+     "text": "The king of Ugarit panicked",
+     "start": 100.929,
+     "end": 102.295
+    },
+    {
+     "text": "summoned a scribe that night",
+     "start": 102.295,
+     "end": 103.771
+    },
+    {
+     "text": "and dictated a plea by oil lamp",
+     "start": 103.771,
+     "end": 105.624
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L18",
+   "text": "Enemy ships have come, and my cities are burning. My troops are in Hittite lands, my ships in the west.",
+   "section": "The Port Falls",
+   "start": 106.004,
+   "end": 111.536,
+   "chunks": [
+    {
+     "text": "Enemy ships have come",
+     "start": 106.004,
+     "end": 107.128
+    },
+    {
+     "text": "and my cities are burning",
+     "start": 107.128,
+     "end": 108.524
+    },
+    {
+     "text": "My troops are in Hittite lands",
+     "start": 108.524,
+     "end": 110.301
+    },
+    {
+     "text": "my ships in the west",
+     "start": 110.301,
+     "end": 111.536
+    }
+   ],
+   "quote": true,
+   "before": []
+  },
+  {
+   "id": "L19",
+   "text": "Seven enemy ships have already inflicted heavy damage on us.",
+   "section": "The Port Falls",
+   "start": 111.916,
+   "end": 115.002,
+   "chunks": [
+    {
+     "text": "Seven enemy ships have already",
+     "start": 111.916,
+     "end": 113.355
+    },
+    {
+     "text": "inflicted heavy damage on us",
+     "start": 113.355,
+     "end": 115.002
+    }
+   ],
+   "quote": true,
+   "before": []
+  },
+  {
+   "id": "L20",
+   "text": "Shortly after the letter was finished, Ugarit was breached, and the entire city went up in flames.",
+   "section": "The Port Falls",
+   "start": 115.382,
+   "end": 120.253,
+   "chunks": [
+    {
+     "text": "Shortly after the letter was finished",
+     "start": 115.382,
+     "end": 117.057
+    },
+    {
+     "text": "Ugarit was breached",
+     "start": 117.057,
+     "end": 118.223
+    },
+    {
+     "text": "and the entire city went up in flames",
+     "start": 118.223,
+     "end": 120.253
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L21",
+   "text": "Fire tore into the archive, baking the soft clay hard as pottery and preserving the plea to this day.",
+   "section": "The Port Falls",
+   "start": 120.633,
+   "end": 125.629,
+   "chunks": [
+    {
+     "text": "Fire tore into the archive",
+     "start": 120.633,
+     "end": 122.175
+    },
+    {
+     "text": "baking the soft clay hard as pottery",
+     "start": 122.175,
+     "end": 124.032
+    },
+    {
+     "text": "and preserving the plea to this day",
+     "start": 124.032,
+     "end": 125.629
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L22",
+   "text": "Across the sea, a major earthquake struck Mycenae, splitting its walls and sending residents fleeing for their lives.",
+   "section": "Dominoes Falling",
+   "start": 127.929,
+   "end": 133.825,
+   "chunks": [
+    {
+     "text": "Across the sea",
+     "start": 127.929,
+     "end": 128.788
+    },
+    {
+     "text": "a major earthquake struck Mycenae",
+     "start": 128.788,
+     "end": 130.638
+    },
+    {
+     "text": "splitting its walls and sending",
+     "start": 130.638,
+     "end": 132.126
+    },
+    {
+     "text": "residents fleeing for their lives",
+     "start": 132.126,
+     "end": 133.825
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Dominoes Falling"
+    }
+   ]
+  },
+  {
+   "id": "L23",
+   "text": "In southern Greece, the palace at Pylos caught fire, and rows of olive oil jars exploded in the storerooms.",
+   "section": "Dominoes Falling",
+   "start": 134.205,
+   "end": 139.637,
+   "chunks": [
+    {
+     "text": "In southern Greece",
+     "start": 134.205,
+     "end": 135.186
+    },
+    {
+     "text": "the palace at Pylos caught fire",
+     "start": 135.186,
+     "end": 136.938
+    },
+    {
+     "text": "and rows of olive oil jars",
+     "start": 136.938,
+     "end": 138.188
+    },
+    {
+     "text": "exploded in the storerooms",
+     "start": 138.188,
+     "end": 139.637
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L24",
+   "text": "Starving people stormed the granaries with torches, smashing jars and looting the last reserves of grain.",
+   "section": "Dominoes Falling",
+   "start": 140.017,
+   "end": 145.15,
+   "chunks": [
+    {
+     "text": "Starving people stormed",
+     "start": 140.017,
+     "end": 141.074
+    },
+    {
+     "text": "the granaries with torches",
+     "start": 141.074,
+     "end": 142.443
+    },
+    {
+     "text": "smashing jars and looting",
+     "start": 142.443,
+     "end": 143.741
+    },
+    {
+     "text": "the last reserves of grain",
+     "start": 143.741,
+     "end": 145.15
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L25",
+   "text": "The Hittite royal family loaded treasure onto oxcarts, passed through the Lion Gate of Hattusa, and abandoned the capital.",
+   "section": "Dominoes Falling",
+   "start": 145.53,
+   "end": 151.673,
+   "chunks": [
+    {
+     "text": "The Hittite royal family",
+     "start": 145.53,
+     "end": 146.657
+    },
+    {
+     "text": "loaded treasure onto oxcarts",
+     "start": 146.657,
+     "end": 148.467
+    },
+    {
+     "text": "passed through the Lion",
+     "start": 148.467,
+     "end": 149.467
+    },
+    {
+     "text": "Gate of Hattusa",
+     "start": 149.467,
+     "end": 150.49
+    },
+    {
+     "text": "and abandoned the capital",
+     "start": 150.49,
+     "end": 151.673
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L26",
+   "text": "In Egypt, Pharaoh Ramesses III set an ambush at the Nile Delta and drove back the seaborne fleets.",
+   "section": "Dominoes Falling",
+   "start": 152.053,
+   "end": 157.067,
+   "chunks": [
+    {
+     "text": "In Egypt",
+     "start": 152.053,
+     "end": 152.667
+    },
+    {
+     "text": "Pharaoh Ramesses III set",
+     "start": 152.667,
+     "end": 153.953
+    },
+    {
+     "text": "an ambush at the Nile Delta",
+     "start": 153.953,
+     "end": 155.334
+    },
+    {
+     "text": "and drove back the seaborne fleets",
+     "start": 155.334,
+     "end": 157.067
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L27",
+   "text": "Egypt saved its homeland, yet lost Syria and Canaan, and could no longer pay the workers building royal tombs.",
+   "section": "Dominoes Falling",
+   "start": 157.447,
+   "end": 163.226,
+   "chunks": [
+    {
+     "text": "Egypt saved its homeland",
+     "start": 157.447,
+     "end": 158.853
+    },
+    {
+     "text": "yet lost Syria and Canaan",
+     "start": 158.853,
+     "end": 160.448
+    },
+    {
+     "text": "and could no longer pay",
+     "start": 160.448,
+     "end": 161.436
+    },
+    {
+     "text": "the workers building royal tombs",
+     "start": 161.436,
+     "end": 163.226
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L28",
+   "text": "Stone palaces crumbled into ruins, and later settlers built mud-and-thatch huts beside them to herd a few goats.",
+   "section": "After the Ruins",
+   "start": 165.526,
+   "end": 171.156,
+   "chunks": [
+    {
+     "text": "Stone palaces crumbled into ruins",
+     "start": 165.526,
+     "end": 167.403
+    },
+    {
+     "text": "and later settlers built",
+     "start": 167.403,
+     "end": 168.438
+    },
+    {
+     "text": "mud-and-thatch huts beside",
+     "start": 168.438,
+     "end": 169.736
+    },
+    {
+     "text": "them to herd a few goats",
+     "start": 169.736,
+     "end": 171.156
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "After the Ruins"
+    }
+   ]
+  },
+  {
+   "id": "L29",
+   "text": "With the old empires gone, Phoenician city-states along the Lebanese coast took over the Mediterranean trade.",
+   "section": "After the Ruins",
+   "start": 171.536,
+   "end": 176.822,
+   "chunks": [
+    {
+     "text": "With the old empires gone",
+     "start": 171.536,
+     "end": 172.857
+    },
+    {
+     "text": "Phoenician city-states along",
+     "start": 172.857,
+     "end": 174.214
+    },
+    {
+     "text": "the Lebanese coast took",
+     "start": 174.214,
+     "end": 175.25
+    },
+    {
+     "text": "over the Mediterranean trade",
+     "start": 175.25,
+     "end": 176.822
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L30",
+   "text": "Phoenician merchants kept accounts with twenty-two letters, which the Greeks adapted and passed down as our alphabet today.",
+   "section": "After the Ruins",
+   "start": 177.202,
+   "end": 182.949,
+   "chunks": [
+    {
+     "text": "Phoenician merchants kept",
+     "start": 177.202,
+     "end": 178.344
+    },
+    {
+     "text": "accounts with twenty-two letters",
+     "start": 178.344,
+     "end": 179.927
+    },
+    {
+     "text": "which the Greeks adapted and passed",
+     "start": 179.927,
+     "end": 181.391
+    },
+    {
+     "text": "down as our alphabet today",
+     "start": 181.391,
+     "end": 182.949
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L31",
+   "text": "Sand buried the stone docks of Ugarit, while two hundred kilometers south at Tyre, ships sailed out loaded with purple cloth.",
+   "section": "After the Ruins",
+   "start": 183.329,
+   "end": 189.401,
+   "chunks": [
+    {
+     "text": "Sand buried the stone docks of Ugarit",
+     "start": 183.329,
+     "end": 185.191
+    },
+    {
+     "text": "while two hundred",
+     "start": 185.191,
+     "end": 185.906
+    },
+    {
+     "text": "kilometers south at Tyre",
+     "start": 185.906,
+     "end": 187.334
+    },
+    {
+     "text": "ships sailed out loaded",
+     "start": 187.334,
+     "end": 188.429
+    },
+    {
+     "text": "with purple cloth",
+     "start": 188.429,
+     "end": 189.401
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L32",
+   "text": "The old empires were torn up by the roots, and new traders were already open for business. Which missing metal forced humanity into the Iron Age? Find out next time.",
+   "section": "After the Ruins",
+   "start": 189.781,
+   "end": 198.701,
+   "chunks": [
+    {
+     "text": "The old empires were",
+     "start": 189.781,
+     "end": 190.634
+    },
+    {
+     "text": "torn up by the roots",
+     "start": 190.634,
+     "end": 191.784
+    },
+    {
+     "text": "and new traders were",
+     "start": 191.784,
+     "end": 192.665
+    },
+    {
+     "text": "already open for business",
+     "start": 192.665,
+     "end": 194.172
+    },
+    {
+     "text": "Which missing metal forced",
+     "start": 194.172,
+     "end": 195.399
+    },
+    {
+     "text": "humanity into the Iron Age?",
+     "start": 195.399,
+     "end": 197.381
+    },
+    {
+     "text": "Find out next time",
+     "start": 197.381,
+     "end": 198.701
+    }
+   ],
+   "quote": false,
+   "before": []
+  }
+ ]
+}

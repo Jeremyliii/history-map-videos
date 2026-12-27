@@ -1,0 +1,19 @@
+{
+ "engine": "command",
+ "voice": "multi_male_qingcang_v3_uranus_bigtts",
+ "rate": "1.25",
+ "master": "doc",
+ "semis": 0,
+ "wet": 0.06,
+ "quote_semis": -1.0,
+ "quote_wet": 0.22,
+ "gap_line": 0.35,
+ "gap_section": 0.5,
+ "pause_comma": 0.2,
+ "pause_full": 0.2,
+ "pause_inside": 0.06,
+ "quote_voice": "multi_male_yizhipiannan_v3_uranus_bigtts",
+ "quote_rate": "1.25",
+ "command": "node ~/apps/history-maps/tools/voice/doubao_say.js {text} {out} {voice} 1.25",
+ "music_under": -11
+}

@@ -1,0 +1,992 @@
+[
+ {
+  "file": "whoosh/01_Titan_D.wav",
+  "category": "whoosh",
+  "duration": 3.35,
+  "description": "Heavy cinematic trailer whoosh (deep, big pass-by)",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Federico Soler Fernández - Effective Trailer Whooshes",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Federico%20Soler%20Fern%C3%A1ndez%20-%20Effective%20Trailer%20Whooshes/Titan%20D.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "whoosh/02_Action_B.wav",
+  "category": "whoosh",
+  "duration": 4.21,
+  "description": "Fast trailer action whoosh",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Federico Soler Fernández - Effective Trailer Whooshes",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Federico%20Soler%20Fern%C3%A1ndez%20-%20Effective%20Trailer%20Whooshes/Action%20B.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "whoosh/03_W_a_P_Epic_Whoosh_8.wav",
+  "category": "whoosh",
+  "duration": 2.62,
+  "description": "Epic airy whoosh for scene cut",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - CB Sound Design - Whoosh And Push",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/CB%20Sound%20Design%20-%20Whoosh%20And%20Push/W_a_P_Epic_Whoosh_8.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "whoosh/04_WHSH_Whoosh_Low_07_JSE_TW1.wav",
+  "category": "whoosh",
+  "duration": 23.69,
+  "description": "Low, slow transition whoosh",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Justsoundeffects - Transition Whooshes Vol. 1",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Justsoundeffects%20-%20Transition%20Whooshes%20Vol.%201/WHSH_Whoosh%20Low%2007_JSE_TW1.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "whoosh/05_Woosh_Debris.wav",
+  "category": "whoosh",
+  "duration": 2.03,
+  "description": "Whoosh with debris tail (map zoom into ruins)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Cinematic Sound Design - Colossal Impacts",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Cinematic%20Sound%20Design%20-%20Colossal%20Impacts/Woosh%20Debris.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "whoosh/06_EFX_SD_Sliding_Whoosh_By_15.wav",
+  "category": "whoosh",
+  "duration": 4.3,
+  "description": "Long sliding whoosh-by (camera pan across map)",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Sliding Whoosh By",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Sliding%20Whoosh%20By/EFX%20SD%20Sliding%20Whoosh%20By%2015.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "whoosh/07_transition_t04_soft_016.wav",
+  "category": "whoosh",
+  "duration": 1.0,
+  "description": "Soft short transition swish (subtle cut)",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Alexander Kopeikin - Transitions HD",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Alexander%20Kopeikin%20-%20Transitions%20HD/transition%20t04%20soft%20016.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "whoosh/08_Swirl_Whoosh_HW_42.wav",
+  "category": "whoosh",
+  "duration": 10.16,
+  "description": "Swirling whoosh (spinning reveal)",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Mechanical Wave - Hits Whoosh",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Mechanical%20Wave%20-%20Hits%20Whoosh/Swirl%20Whoosh_HW%2042.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/01_Boom_005.wav",
+  "category": "impact",
+  "duration": 4.0,
+  "description": "Trailer boom, deep sub hit",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Federico Soler Fernández - Effective Trailer Booms",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Federico%20Soler%20Fern%C3%A1ndez%20-%20Effective%20Trailer%20Booms/Boom%20005.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/02_Boom_036.wav",
+  "category": "impact",
+  "duration": 3.75,
+  "description": "Trailer boom with long tail",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Federico Soler Fernández - Effective Trailer Booms",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Federico%20Soler%20Fern%C3%A1ndez%20-%20Effective%20Trailer%20Booms/Boom%20036.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/03_EffectiveTrailer_Booms_Vol2_011.wav",
+  "category": "impact",
+  "duration": 13.07,
+  "description": "Huge trailer boom, long decay (title slam)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Federico Soler - Effective Trailer Booms Vol. 2",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Federico%20Soler%20-%20Effective%20Trailer%20Booms%20Vol.%202/EffectiveTrailer_Booms_Vol2_011.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/04_Impact_021.wav",
+  "category": "impact",
+  "duration": 2.28,
+  "description": "Epic cinematic impact",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - 344 Audio - Epic Impacts Vol. 1",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/344%20Audio%20-%20Epic%20Impacts%20Vol.%201/Impact%20021.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/05_Impact_038.wav",
+  "category": "impact",
+  "duration": 2.6,
+  "description": "Epic cinematic impact, punchy",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - 344 Audio - Epic Impacts Vol. 1",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/344%20Audio%20-%20Epic%20Impacts%20Vol.%201/Impact%20038.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/06_Bluezone_BC0294_modern_cinematic_impact_boom_003.wav",
+  "category": "impact",
+  "duration": 5.0,
+  "description": "Modern cinematic impact boom",
+  "source": "Sonniss #GameAudioGDC 2024 bundle - BluezoneCorp - Modern Cinematic Impact",
+  "source_url": "https://archive.org/download/sonniss-gdc-2024-game-audio-bundle-normalized/BluezoneCorp%20-%20Modern%20Cinematic%20Impact/Bluezone_BC0294_modern_cinematic_impact_boom_003.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/07_DSGNBoom_Cinematic_Hit_MWSFX_CF_05.wav",
+  "category": "impact",
+  "duration": 8.12,
+  "description": "Cinematic hit with reverb tail",
+  "source": "Sonniss #GameAudioGDC 2024 bundle - Mechanical Wave - Cinematic Feel",
+  "source_url": "https://archive.org/download/sonniss-gdc-2024-game-audio-bundle-normalized/Mechanical%20Wave%20-%20Cinematic%20Feel/DSGNBoom_Cinematic%20Hit_MWSFX_CF%2005.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "impact/08_DSGNBram_Cinematic_Horn_Braam_Epic_Cinematic_Dark_Instrument.wav",
+  "category": "impact",
+  "duration": 11.66,
+  "description": "Dark horn BRAAM (Inception-style), for collapse reveals",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Jake Fielding - Cinematic Horn Braams",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Jake%20Fielding%20-%20Cinematic%20Horn%20Braams/DSGNBram____Cinematic%20Horn%20Braam%2C%20Epic%2C%20Cinematic%2C%20Dark%2C%20Instrument%2C%20Huge-32.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "riser/01_Riser_027.wav",
+  "category": "riser",
+  "duration": 19.23,
+  "description": "Long trailer riser building tension",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Risers",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Risers/Riser%20027.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "riser/02_Riser_078.wav",
+  "category": "riser",
+  "duration": 4.78,
+  "description": "Short trailer riser",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Risers",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Risers/Riser%20078.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "riser/03_Riser_088.wav",
+  "category": "riser",
+  "duration": 3.89,
+  "description": "Short trailer riser, alt",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Risers",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Risers/Riser%20088.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "riser/04_DSGNRise_Cinematic_Metallic_Riser_Trailer_Designed_Eerie_Wai.wav",
+  "category": "riser",
+  "duration": 15.86,
+  "description": "Eerie metallic riser (dread)",
+  "source": "Sonniss #GameAudioGDC 2024 bundle - Jake Fielding - Haunted Metal Vol.2 - Cinematic Creaks & Risers",
+  "source_url": "https://archive.org/download/sonniss-gdc-2024-game-audio-bundle-normalized/Jake%20Fielding%20-%20Haunted%20Metal%20Vol.2%20-%20Cinematic%20Creaks%20%26%20Risers/DSGNRise_Cinematic%20Metallic%20Riser%2C%20Trailer%2C%20Designed%20Eerie%20Wail_JF_Haunted%20Metal%20Vol%202_02.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "riser/05_Bluezone-BC0212-rise-001.wav",
+  "category": "riser",
+  "duration": 24.41,
+  "description": "Cinematic tension rise",
+  "source": "Sonniss #GameAudioGDC 2016 bundle - Bluezone - Cinematic Tension Sound Effects",
+  "source_url": "https://archive.org/download/sonniss-gdc-2016-game-audio-bundle-normalized/Bluezone%20-%20Cinematic%20Tension%20Sound%20Effects/Bluezone-BC0212-rise-001.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "riser/06_Downer_013.wav",
+  "category": "riser",
+  "duration": 5.73,
+  "description": "Downer / reverse-riser (deflate after reveal)",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Downers",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Downers/Downer%20013.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "riser/07_Transition_Braam_Slow_Dark_Creepy.wav",
+  "category": "riser",
+  "duration": 3.77,
+  "description": "Slow dark creepy braam transition",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Cinematic Sound Design - Ultra Transitions & Impacts",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Cinematic%20Sound%20Design%20-%20Ultra%20Transitions%20%26%20Impacts/Transition%20Braam%20Slow%20Dark%20Creepy.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/01_Handwriting_Quill_012.wav",
+  "category": "paper_quill",
+  "duration": 9.12,
+  "description": "Quill pen writing on paper",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - SoundBits - Handwriting Sound Effects",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/SoundBits%20-%20Handwriting%20Sound%20Effects/Handwriting_Quill_012.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/02_Handwriting_FountainPen_023.wav",
+  "category": "paper_quill",
+  "duration": 1.39,
+  "description": "Fountain pen writing",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - SoundBits - Handwriting Sound Effects",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/SoundBits%20-%20Handwriting%20Sound%20Effects/Handwriting_FountainPen_023.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/03_PAPRMisc_Antique_Books_Slow_Page_Turns_6_344_Audio_Antiques_.wav",
+  "category": "paper_quill",
+  "duration": 13.38,
+  "description": "Slow page turns of an antique book",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - 344 Audio - Antique Books",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/344%20Audio%20-%20Antique%20Books/PAPRMisc_Antique%20Books%20Slow%20Page%20Turns%206_344%20Audio_Antiques%20-%20Books.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/04_PAPRMisc_Antique_Books_Flicking_Through_Pages_11_344_Audio_A.wav",
+  "category": "paper_quill",
+  "duration": 1.52,
+  "description": "Flicking through old book pages",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - 344 Audio - Antique Books",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/344%20Audio%20-%20Antique%20Books/PAPRMisc_Antique%20Books%20Flicking%20Through%20Pages%2011_344%20Audio_Antiques%20-%20Books.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/05_Paper_Pergament_Pages_Turn_Flip_20.wav",
+  "category": "paper_quill",
+  "duration": 1.06,
+  "description": "Parchment page flip",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - The Soundcatcher - Paperlife",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/The%20Soundcatcher%20-%20Paperlife/Paper_Pergament_Pages_Turn_Flip_20.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/06_PM_BA_BOOK_0_29_Book_Open_Paper.wav",
+  "category": "paper_quill",
+  "duration": 1.37,
+  "description": "Book opening",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - PMSFX - Books Alive",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/PMSFX%20-%20Books%20Alive/PM_BA_BOOK_0_29%20Book%2C%20Open%2C%20Paper.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/07_Paper_Rustling_Movement_Handling_50.wav",
+  "category": "paper_quill",
+  "duration": 2.0,
+  "description": "Paper rustle / handling (scroll unrolling stand-in)",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - The Soundcatcher - Paperlife",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/The%20Soundcatcher%20-%20Paperlife/Paper_Rustling_Movement_Handling_50.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "paper_quill/08_Parched_drawing_crisp_paper_notebook_pen_stroke_scribble_sho.wav",
+  "category": "paper_quill",
+  "duration": 0.47,
+  "description": "Pen stroke scribble on crisp paper",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - Eiravaein Sound - Parched",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/Eiravaein%20Sound%20-%20Parched/Parched%2Cdrawing%2Ccrisp%2Cpaper%2Cnotebook%2Cpen%2Cstroke%2Cscribble%2Cshort%2Csteady.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "fire/01_Designed_Fire_-_Impacts_-_Large_ignition_03.wav",
+  "category": "fire",
+  "duration": 12.05,
+  "description": "Large fire ignition impact (city catches fire)",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Gregor Quendel – Designed Fire",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Gregor%20Quendel%20%E2%80%93%20Designed%20Fire/Designed%20Fire%20-%20Impacts%20-%20Large%2C%20ignition%2003.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "fire/02_Designed_Fire_-_Swooshes_-_Burst_evolving_34.wav",
+  "category": "fire",
+  "duration": 10.19,
+  "description": "Fire burst swoosh",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Gregor Quendel – Designed Fire",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Gregor%20Quendel%20%E2%80%93%20Designed%20Fire/Designed%20Fire%20-%20Swooshes%20-%20Burst%2C%20evolving%2034.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "fire/03_Designed_Fire_-_Textures_-_Rumbling_glitch.wav",
+  "category": "fire",
+  "duration": 25.0,
+  "description": "Rumbling designed fire texture",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Gregor Quendel – Designed Fire",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Gregor%20Quendel%20%E2%80%93%20Designed%20Fire/Designed%20Fire%20-%20Textures%20-%20Rumbling%2C%20glitch.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "fire/04_Burning_House_t2_Fire_high_intensity_with_sizzling_and_some_.wav",
+  "category": "fire",
+  "duration": 30.0,
+  "description": "Burning house, high intensity with debris (burning city bed)",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Pole Position - The Burning House Library",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Pole%20Position%20-%20The%20Burning%20House%20Library/Burning_House_t2_Fire_high_intensity_with_sizzling_and_some_debris_RE50_1.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "fire/05_Burning_House_t4_Fire_low_intensity_with_crackling_MKH8060.wav",
+  "category": "fire",
+  "duration": 30.0,
+  "description": "Burning house, low intensity crackle",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Pole Position - The Burning House Library",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Pole%20Position%20-%20The%20Burning%20House%20Library/Burning_House_t4_Fire_low_intensity_with_crackling_MKH8060.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "fire/06_sm-fire-firewood-small-03-DPAmono.wav",
+  "category": "fire",
+  "duration": 14.34,
+  "description": "Small wood fire crackle (torch/campfire)",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - The Sound Keeper - Small Fire",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/The%20Sound%20Keeper%20-%20Small%20Fire/sm-fire-firewood-small-03-DPAmono.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/01_Sword_Scrapes_Multiple_Battle_Metal_Slash_Draw.wav",
+  "category": "sword_battle",
+  "duration": 4.92,
+  "description": "Multiple sword draws and scrapes",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - 344 Audio - Medieval Battle",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/344%20Audio%20-%20Medieval%20Battle/Sword%20Scrapes%20Multiple%2C%20Battle%2C%20Metal%2C%20Slash%2C%20Draw.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/02_SWORD_Hit_Metal_02.wav",
+  "category": "sword_battle",
+  "duration": 0.66,
+  "description": "Sword hitting metal",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - SmartSoundFX – Medieval",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/SmartSoundFX%20%E2%80%93%20Medieval/SWORD%20Hit%20Metal%2002.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/03_Weapon_Impact_Parry_01.wav",
+  "category": "sword_battle",
+  "duration": 0.92,
+  "description": "Weapon parry clash",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - Double Trouble Audio - Medieval Armor and Impacts",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/Double%20Trouble%20Audio%20-%20Medieval%20Armor%20and%20Impacts/Weapon_Impact_Parry_01.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/04_SWSH_Sword_Slash_Impact_V2_Assorted_18_DDUMAIS_NONE.wav",
+  "category": "sword_battle",
+  "duration": 0.9,
+  "description": "Sword slash impact",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - David Dumais Audio - Melee Weapons Sound Effects Pack 1",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/David%20Dumais%20Audio%20-%20Melee%20Weapons%20Sound%20Effects%20Pack%201/SWSH_Sword%20Slash%20Impact%20V2%20Assorted%2018_DDUMAIS_NONE.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/05_METLFric_Designed_Metal_Sword_Sheath_04_DDUMAIS_NONE.wav",
+  "category": "sword_battle",
+  "duration": 0.68,
+  "description": "Sword unsheath (designed)",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - David Dumais Audio - Melee Weapons Sound Effects Pack 1",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/David%20Dumais%20Audio%20-%20Melee%20Weapons%20Sound%20Effects%20Pack%201/METLFric_Designed%20Metal%20Sword%20Sheath%2004_DDUMAIS_NONE.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/06_WEAPSwrd_Sword_Slide_Cuts_Metallic_Impact_CM4_2_344_Audio_Me.wav",
+  "category": "sword_battle",
+  "duration": 12.75,
+  "description": "Sword slide cuts, metallic impacts (sequence)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - 344 Audio - Historical Weapons Vol. 2",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/344%20Audio%20-%20Historical%20Weapons%20Vol.%202/WEAPSwrd_Sword%20Slide%20Cuts%2C%20Metallic%2C%20Impact%20CM4%202_344%20Audio_Medieval%20Weapons%20Vol%202.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/07_EFX_EXT_GROUP_Battle_Steady_Fighting_03_A.wav",
+  "category": "sword_battle",
+  "duration": 29.78,
+  "description": "Battle melee, steady fighting group",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Battle Crowd",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Battle%20Crowd/EFX%20EXT%20GROUP%20Battle%20Steady%20Fighting%2003%20A.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sword_battle/08_BOW_Arrow_Hit_05.wav",
+  "category": "sword_battle",
+  "duration": 1.02,
+  "description": "Arrow hit",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - SmartSoundFX – Medieval",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/SmartSoundFX%20%E2%80%93%20Medieval/BOW%20Arrow%20Hit%2005.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "crowd_army/01_Battle_Cry_Charge_Screams_Army_Attacking_Running_1.wav",
+  "category": "crowd_army",
+  "duration": 4.85,
+  "description": "Army battle cry and charge",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - 344 Audio - Medieval Battle",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/344%20Audio%20-%20Medieval%20Battle/Battle%20Cry%2C%20Charge%2C%20Screams%2C%20Army%20Attacking%2C%20Running%201.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "crowd_army/02_EFX_EXT_GROUP_Battle_Approach_01_A.wav",
+  "category": "crowd_army",
+  "duration": 22.27,
+  "description": "Army approaching for battle",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Battle Crowd",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Battle%20Crowd/EFX%20EXT%20GROUP%20Battle%20Approach%2001%20A.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "crowd_army/03_EFX_EXT_GROUP_Battle_Cry_03_A.wav",
+  "category": "crowd_army",
+  "duration": 13.09,
+  "description": "Group battle cry",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Battle Crowd",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Battle%20Crowd/EFX%20EXT%20GROUP%20Battle%20Cry%2003%20A.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "crowd_army/04_EFX_EXT_GROUP_Marching_Puddle_Mud_01.wav",
+  "category": "crowd_army",
+  "duration": 18.39,
+  "description": "Group marching in mud",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Battle Crowd",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Battle%20Crowd/EFX%20EXT%20GROUP%20Marching%20Puddle%20Mud%2001.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "crowd_army/05_EFX_EXT_GROUP_Unrest_Murmur_01_A.wav",
+  "category": "crowd_army",
+  "duration": 29.96,
+  "description": "Crowd unrest murmur (uprising, famine)",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Battle Crowd",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Battle%20Crowd/EFX%20EXT%20GROUP%20Unrest%20Murmur%2001%20A%20.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "crowd_army/06_EFX_EXT_GROUP_Battle_Celebration_02_A.wav",
+  "category": "crowd_army",
+  "duration": 22.33,
+  "description": "Victory celebration of a crowd/army",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Battle Crowd",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Battle%20Crowd/EFX%20EXT%20GROUP%20Battle%20Celebration%2002%20A.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "crowd_army/07_EFX_EXT_GROUP_Battle_End_Agony_Moans_02_A.wav",
+  "category": "crowd_army",
+  "duration": 29.86,
+  "description": "Aftermath: wounded moans after battle",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Coll Anderson - Battle Crowd",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Coll%20Anderson%20-%20Battle%20Crowd/EFX%20EXT%20GROUP%20Battle%20End%20Agony%20Moans%2002%20A.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "horses_chariot/01_G4F_SFX06_-_HORSES_-_Galloping_outside_in_sand.wav",
+  "category": "horses_chariot",
+  "duration": 23.45,
+  "description": "Horse galloping on sand",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - G4F SFX - Horses",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/G4F%20SFX%20-%20Horses/G4F%20SFX06%20-%20HORSES%20-%20Galloping%20outside%20in%20sand.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "horses_chariot/02_G4F_SFX06_-_HORSES_-_Walking_on_stone_03.wav",
+  "category": "horses_chariot",
+  "duration": 24.77,
+  "description": "Horse walking on stone",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - G4F SFX - Horses",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/G4F%20SFX%20-%20Horses/G4F%20SFX06%20-%20HORSES%20-%20Walking%20on%20stone%2003.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "horses_chariot/03_G4F_SFX06_-_HORSES_-_Whinny_distant_01.wav",
+  "category": "horses_chariot",
+  "duration": 8.56,
+  "description": "Distant horse whinny",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - G4F SFX - Horses",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/G4F%20SFX%20-%20Horses/G4F%20SFX06%20-%20HORSES%20-%20Whinny%20distant%2001.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "horses_chariot/04_G4F_SFX06_-_HORSES_-_Snort_03.wav",
+  "category": "horses_chariot",
+  "duration": 3.79,
+  "description": "Horse snort",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - G4F SFX - Horses",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/G4F%20SFX%20-%20Horses/G4F%20SFX06%20-%20HORSES%20-%20Snort%2003.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "horses_chariot/05_FEETHors_Draft_Horse_Trot_On_Concrete_03_STEREO_DRCA_HOCA_Us.wav",
+  "category": "horses_chariot",
+  "duration": 25.0,
+  "description": "Draft horse trotting",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Dramatic Cat - Horse Carriage - Draft Horse",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Dramatic%20Cat%20-%20Horse%20Carriage%20-%20Draft%20Horse/FEETHors_Draft%20Horse%20Trot%20On%20Concrete%2003%20STEREO_DRCA_HOCA_UsiPro.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "horses_chariot/06_VEHWagn_Wood_Cart_Roll_On_Stone_Pavement_In_Courtyard_03_DRC.wav",
+  "category": "horses_chariot",
+  "duration": 16.4,
+  "description": "Wooden cart rolling on stone (chariot/wagon)",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Dramatic Cat - Horse Carriage - Draft Horse",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Dramatic%20Cat%20-%20Horse%20Carriage%20-%20Draft%20Horse/VEHWagn_Wood%20Cart%20Roll%20On%20Stone%20Pavement%20In%20Courtyard%2003_DRCA_HOCA_Kmr81i.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sea_ships/01_GS_broadside_001.wav",
+  "category": "sea_ships",
+  "duration": 4.17,
+  "description": "Ship cannon broadside (naval battle)",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Gladestock Studios - Naval Warfare",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Gladestock%20Studios%20-%20Naval%20Warfare/GS%20broadside%20001.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sea_ships/02_GS_projectile_splash_004.wav",
+  "category": "sea_ships",
+  "duration": 1.91,
+  "description": "Projectile splash into sea",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Gladestock Studios - Naval Warfare",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Gladestock%20Studios%20-%20Naval%20Warfare/GS%20projectile%20splash%20004.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sea_ships/03_JSE_Ocean_Waves_Strong_Cliff_09.wav",
+  "category": "sea_ships",
+  "duration": 30.0,
+  "description": "Strong ocean waves on cliff",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - justsoundeffects - Ocean Waves",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/justsoundeffects%20-%20Ocean%20Waves/JSE_Ocean%20Waves%20Strong%20Cliff_09.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sea_ships/04_17_Heavy_waves_on_rocks_near_field_rain_3.wav",
+  "category": "sea_ships",
+  "duration": 30.0,
+  "description": "Heavy Mediterranean storm waves on rocks",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Ivo Vicic - Sirocco Sea Storm - Mediterranean sea",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Ivo%20Vicic%20-%20Sirocco%20Sea%20Storm%20-%20Mediterranean%20sea/17%20Heavy%20waves_on%20rocks_near%20field_rain%203.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sea_ships/05_JSE_Ocean_Waves_Gentle_Sand_07.wav",
+  "category": "sea_ships",
+  "duration": 30.0,
+  "description": "Gentle waves on sand (calm sea)",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - justsoundeffects - Ocean Waves",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/justsoundeffects%20-%20Ocean%20Waves/JSE_Ocean%20Waves%20Gentle%20Sand_07.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sea_ships/06_DA_03_Dock_Ambience_09_Boat_Berth_Creak_Port_T09.wav",
+  "category": "sea_ships",
+  "duration": 29.19,
+  "description": "Boat at berth, creaking (harbour)",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - West Wolf - Dock Ambiences and SFX",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/West%20Wolf%20-%20Dock%20Ambiences%20and%20SFX/DA%2003%20Dock%20Ambience_09_%20Boat%2C%20Berth%2C%20Creak%2C%20Port_T09.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "sea_ships/07_43_Inside_boat_rain_2.wav",
+  "category": "sea_ships",
+  "duration": 30.0,
+  "description": "Inside a boat in rain",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Ivo Vicic - Sirocco Sea Storm - Mediterranean sea",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Ivo%20Vicic%20-%20Sirocco%20Sea%20Storm%20-%20Mediterranean%20sea/43%20Inside%20boat_rain%202.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "wind_desert/01_WEATHER_WIND_Beach_Strong_Gusty_Storm_Sands_Seaweed_Tierra_D.wav",
+  "category": "wind_desert",
+  "duration": 30.0,
+  "description": "Strong gusty wind with sand (sandstorm)",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Articulated Sounds - Rare Winds",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Articulated%20Sounds%20-%20Rare%20Winds/WEATHER%20WIND%20Beach%2C%20Strong%2C%20Gusty%2C%20Storm%2C%20Sands%20%26%20Seaweed%2C%20Tierra%20Del%20Fuego%2C%20Argentina%2C%20LOOP.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "wind_desert/02_WEATHER_WIND_Synth_Static_Pitch_Evolutive_Low_Medium_Howling.wav",
+  "category": "wind_desert",
+  "duration": 30.0,
+  "description": "Eerie howling tonal wind",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Articulated Sounds - Rare Winds",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Articulated%20Sounds%20-%20Rare%20Winds/WEATHER%20WIND%20Synth%2C%20Static%20Pitch%2C%20Evolutive%2C%20Low%20Medium%2C%20Howling%2C%20Whistling%2C%20Eerie.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "wind_desert/03_Bolivia_Uyuni_Desert_Amb_Ext_14_ST.wav",
+  "category": "wind_desert",
+  "duration": 30.0,
+  "description": "Real desert ambience (Uyuni, Bolivia)",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Pachamedias - Bolivia Desert Vol.1",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Pachamedias%20-%20Bolivia%20Desert%20Vol.1/Bolivia_Uyuni_Desert_Amb_Ext_14_ST.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "wind_desert/04_03_Wind_grass_strong_hurricane_blast_3.wav",
+  "category": "wind_desert",
+  "duration": 30.0,
+  "description": "Strong hurricane-level wind blast",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Ivo Vicic - Bora wind - European local wind",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Ivo%20Vicic%20-%20Bora%20wind%20-%20European%20local%20wind/03%20Wind_grass_%20strong_hurricane%20blast%203.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "wind_desert/05_Wind_Gusty_Behind_Rock_Bird.wav",
+  "category": "wind_desert",
+  "duration": 29.97,
+  "description": "Gusty mountain wind behind a rock",
+  "source": "Sonniss #GameAudioGDC 2017 bundle - Robin Barstow - Winds of Dovrefjell",
+  "source_url": "https://archive.org/download/sonniss-gdc-2017-game-audio-bundle-normalized/Robin%20Barstow%20-%20Winds%20of%20Dovrefjell/Wind%2C%20Gusty%20Behind%20Rock%20Bird.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "wind_desert/06_WINDDsgn_EXT_Eye_Of_The_Storm_344_Audio_Extreme_Winds_Vol_1.wav",
+  "category": "wind_desert",
+  "duration": 23.19,
+  "description": "Designed storm wind (eye of the storm)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - 344 Audio - Extreme Winds Vol. 1",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/344%20Audio%20-%20Extreme%20Winds%20Vol.%201/WINDDsgn_EXT%2C%20Eye%20Of%20The%20Storm_344%20Audio_Extreme%20Winds%20Vol%201.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "earthquake/01_G4F_SFX09_Design_-_METAL_-_Earthquake_01.wav",
+  "category": "earthquake",
+  "duration": 29.44,
+  "description": "Designed earthquake with metal stress",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - G4F SFX - SFX09 - Metal",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/G4F%20SFX%20-%20SFX09%20-%20Metal/G4F%20SFX09%20Design%20-%20METAL%20-%20Earthquake%2001.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "earthquake/02_Earthquake_3_-_Big.wav",
+  "category": "earthquake",
+  "duration": 29.97,
+  "description": "Big earthquake rumble",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Olivier Girardot - Guns & Explosions",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Olivier%20Girardot%20-%20Guns%20%26%20Explosions/Earthquake%203%20-%20Big.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "earthquake/03_Bluezone_BC0292_alien_tripod_debris_rock_collapse_earthquake.wav",
+  "category": "earthquake",
+  "duration": 5.64,
+  "description": "Rock collapse + earthquake rumble",
+  "source": "Sonniss #GameAudioGDC 2024 bundle - BluezoneCorp - Alien Tripod",
+  "source_url": "https://archive.org/download/sonniss-gdc-2024-game-audio-bundle-normalized/BluezoneCorp%20-%20Alien%20Tripod/Bluezone_BC0292_alien_tripod_debris_rock_collapse_earthquake_rumble_large_005.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "earthquake/04_Bluezone_BC0275_building_collapse_debris_falling_rock_rubble.wav",
+  "category": "earthquake",
+  "duration": 6.67,
+  "description": "Building collapse, falling rubble",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - BluezoneCorp - Building Collapse",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/BluezoneCorp%20-%20Building%20Collapse/Bluezone_BC0275_building_collapse_debris_falling_rock_rubble_008.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "earthquake/05_Thunder_Rumble_Deep_Fienup_003.wav",
+  "category": "earthquake",
+  "duration": 36.49,
+  "description": "Deep rolling rumble (thunder, works as distant quake)",
+  "source": "Sonniss #GameAudioGDC 2015 bundle - Soundopolis - Natures Fury_Thunder",
+  "source_url": "https://archive.org/download/sonniss-gdc-2015-game-audio-bundle-normalized/Soundopolis%20-%20Natures%20Fury_Thunder/Thunder_Rumble_Deep_Fienup_003.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "earthquake/06_Drone_DungeonRumble_01.wav",
+  "category": "earthquake",
+  "duration": 29.72,
+  "description": "Low dungeon rumble bed",
+  "source": "Sonniss #GameAudioGDC 2016 bundle - Bottle Rocket Fx - The Drone Collection",
+  "source_url": "https://archive.org/download/sonniss-gdc-2016-game-audio-bundle-normalized/Bottle%20Rocket%20Fx%20-%20The%20Drone%20Collection/Drone_DungeonRumble_01.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/01_Interface_Pop_High_Short.wav",
+  "category": "map_ui",
+  "duration": 0.17,
+  "description": "Short high pop (city dot appears)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Cinematic Sound Design - Interface & Infographics",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Cinematic%20Sound%20Design%20-%20Interface%20%26%20Infographics/Interface%20Pop%20High%20Short.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/02_Interface_Accept_Glassy_Snap.wav",
+  "category": "map_ui",
+  "duration": 0.34,
+  "description": "Glassy snap (label appears)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Cinematic Sound Design - Interface & Infographics",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Cinematic%20Sound%20Design%20-%20Interface%20%26%20Infographics/Interface%20Accept%20Glassy%20Snap.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/03_Interface_Percussion_Snap.wav",
+  "category": "map_ui",
+  "duration": 0.49,
+  "description": "Percussive snap (marker placed)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Cinematic Sound Design - Interface & Infographics",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Cinematic%20Sound%20Design%20-%20Interface%20%26%20Infographics/Interface%20Percussion%20Snap.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/04_Ping_003.wav",
+  "category": "map_ui",
+  "duration": 7.81,
+  "description": "Cinematic ping / ding with tail",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Pings",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Pings/Ping%20003.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/05_Ping_020.wav",
+  "category": "map_ui",
+  "duration": 6.46,
+  "description": "Cinematic ping, alt",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Pings",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Pings/Ping%20020.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/06_Woosh_Sweep_Slide_Infographics_Basic.wav",
+  "category": "map_ui",
+  "duration": 0.31,
+  "description": "Infographic slide sweep (arrow/route draws)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - Cinematic Sound Design - Ultra Transitions & Impacts",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/Cinematic%20Sound%20Design%20-%20Ultra%20Transitions%20%26%20Impacts/Woosh%20Sweep%20Slide%20Infographics%20Basic.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/07_Placing_Pieces_on_the_Board_2.wav",
+  "category": "map_ui",
+  "duration": 0.13,
+  "description": "Wooden piece placed on board (army token on map)",
+  "source": "Sonniss #GameAudioGDC 2016 bundle - George Karagioules - SFX for Board Games",
+  "source_url": "https://archive.org/download/sonniss-gdc-2016-game-audio-bundle-normalized/George%20Karagioules%20-%20SFX%20for%20Board%20Games/Placing%20Pieces%20on%20the%20Board%202.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "map_ui/08_Accent_Interface_UI_Alert_Clean_Metallic_Double_Fast.wav",
+  "category": "map_ui",
+  "duration": 0.56,
+  "description": "Clean metallic double UI accent",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Airborne Sound - Interface Accents",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Airborne%20Sound%20-%20Interface%20Accents/Accent%2CInterface%2CUI%2CAlert%2CClean%2CMetallic%2CDouble%2CFast.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "clock_tick/01_CLOCKTick_Crooked_Antique_Clock_344_Audio_Antique_Clocks.wav",
+  "category": "clock_tick",
+  "duration": 19.23,
+  "description": "Antique clock ticking (crooked rhythm)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - 344 Audio - Antique Clocks",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/344%20Audio%20-%20Antique%20Clocks/CLOCKTick_Crooked%20Antique%20Clock_344%20Audio_Antique%20Clocks.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "clock_tick/02_CLOCKTick_InsJ_Clock-03_Ticking_Multi_LOOP.wav",
+  "category": "clock_tick",
+  "duration": 7.28,
+  "description": "Clock ticking loop",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - InspectorJ - Essentials 02 Clocks",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/InspectorJ%20-%20Essentials%2002%20Clocks/CLOCKTick_InsJ_Clock-03_Ticking_Multi_LOOP.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "clock_tick/03_CLOCKTick_Antique_Pocket_Watch_Ticking_01_JSE_CM_Mono.wav",
+  "category": "clock_tick",
+  "duration": 19.88,
+  "description": "Antique pocket watch ticking",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Justsoundeffects - Clocks and Mechanics",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Justsoundeffects%20-%20Clocks%20and%20Mechanics/CLOCKTick_Antique%20Pocket%20Watch%20Ticking%2001_JSE_CM_Mono.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "clock_tick/04_Clock_023.wav",
+  "category": "clock_tick",
+  "duration": 8.0,
+  "description": "Cinematic trailer clock tick (tension)",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Federico Soler Fernández - Effective Trailer Clocks",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Federico%20Soler%20Fern%C3%A1ndez%20-%20Effective%20Trailer%20Clocks/Clock%20023.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "clock_tick/05_CCTS_-_099_-_R_Clock.wav",
+  "category": "clock_tick",
+  "duration": 31.96,
+  "description": "Cinematic tension clock element",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Federico Soler Fernandez - Complex Cinematic Tension Sounds",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Complex%20Cinematic%20Tension%20Sounds/CCTS%20-%20099%20-%20R%20Clock.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "clock_tick/06_CLOCKChim_Old_Wall_Clock_1920_Chimes_Ringing_JSE_CM_Stereo.wav",
+  "category": "clock_tick",
+  "duration": 30.0,
+  "description": "Old wall clock chimes",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Justsoundeffects - Clocks and Mechanics",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Justsoundeffects%20-%20Clocks%20and%20Mechanics/CLOCKChim_Old%20Wall%20Clock%201920%20Chimes%20Ringing_JSE_CM_Stereo.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "stamp_thud/01_10_Hit_Deep_Thud.wav",
+  "category": "stamp_thud",
+  "duration": 7.62,
+  "description": "Deep thud hit (stamp / verdict)",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Baxter Audio - IMPACT",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Baxter%20Audio%20-%20IMPACT/10%20Hit%20Deep%20Thud.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "stamp_thud/02_IMPACT_LOW_THUD_10.wav",
+  "category": "stamp_thud",
+  "duration": 0.2,
+  "description": "Low thud impact",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Shapeforms - Hit & Punch",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Shapeforms%20-%20Hit%20%26%20Punch/IMPACT_LOW_THUD_10.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "stamp_thud/03_DSGNImpt_Metal_Hit_Thud_Thump_Low_Ring_Geofon_1_The_Noisery_.wav",
+  "category": "stamp_thud",
+  "duration": 5.15,
+  "description": "Low metal thud with ring (seal pressed)",
+  "source": "Sonniss #GameAudioGDC 2026 bundle - The Noisery - Moaning Metal",
+  "source_url": "https://archive.org/download/sonniss-gdc-2026-game-audio-bundle-normalized/The%20Noisery%20-%20Moaning%20Metal/DSGNImpt_Metal%20Hit%20Thud%20Thump%20Low%20Ring%20Geofon%201_The%20Noisery_Moaning%20Metal.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "stamp_thud/04_PineBlock_8x22x100cm_FaceDropped100cmOntoMDF_BeyerdynamicTG1.wav",
+  "category": "stamp_thud",
+  "duration": 56.04,
+  "description": "Heavy wooden block thud",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Gibson and Ansell - Got Wood",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Gibson%20and%20Ansell%20-%20Got%20Wood/PineBlock_8x22x100cm_FaceDropped100cmOntoMDF_BeyerdynamicTG137c_Medium.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "stamp_thud/05_Bluezone_BC0297_stone_impact_015.wav",
+  "category": "stamp_thud",
+  "duration": 1.51,
+  "description": "Stone impact (stone tablet set down)",
+  "source": "Sonniss #GameAudioGDC 2024 bundle - BluezoneCorp - Stone Impact",
+  "source_url": "https://archive.org/download/sonniss-gdc-2024-game-audio-bundle-normalized/BluezoneCorp%20-%20Stone%20Impact/Bluezone_BC0297_stone_impact_015.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "stamp_thud/06_PM_RI_Designed_19_Rocks_Impact_Hit_Big_LFE_Heavy_Designed.wav",
+  "category": "stamp_thud",
+  "duration": 1.26,
+  "description": "Heavy designed rock impact with LFE",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - PMSFX - Rocky Impacts",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/PMSFX%20-%20Rocky%20Impacts/PM_RI_Designed_19%20Rocks%20Impact%20Hit%20Big%20LFE%20Heavy%20Designed.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "stamp_thud/07_03_Hit_Big_Drum.wav",
+  "category": "stamp_thud",
+  "duration": 7.15,
+  "description": "Big drum hit (war drum / emphasis)",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - Baxter Audio - IMPACT",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/Baxter%20Audio%20-%20IMPACT/03%20Hit%20Big%20Drum.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "heartbeat/01_Heartbeat_Sound_Design_Pulse_Throb_Steady_Accelerate_Panic_F.wav",
+  "category": "heartbeat",
+  "duration": 56.56,
+  "description": "Designed heartbeat, steady then accelerating (fear)",
+  "source": "Sonniss #GameAudioGDC 2018 bundle - Airborne Sound - Human",
+  "source_url": "https://archive.org/download/sonniss-gdc-2018-game-audio-bundle-normalized/Airborne%20Sound%20-%20Human/Heartbeat%2CSound%20Design%2CPulse%2CThrob%2CSteady%2CAccelerate%2CPanic%2CFear.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "heartbeat/02_SW002_Stethoscope_Chest_Heart_Heartbeat_Blood_Flow_A.wav",
+  "category": "heartbeat",
+  "duration": 25.0,
+  "description": "Real heartbeat through stethoscope",
+  "source": "Sonniss #GameAudioGDC 2016 bundle - ShapingWaves -  STETHOSCOPE",
+  "source_url": "https://archive.org/download/sonniss-gdc-2016-game-audio-bundle-normalized/ShapingWaves%20-%20%20STETHOSCOPE/SW002_Stethoscope_Chest_Heart_Heartbeat_Blood_Flow_A.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "heartbeat/03_selfmade_heartbeat_slow_55bpm.wav",
+  "category": "heartbeat",
+  "duration": 15.09,
+  "description": "Self-made synth heartbeat, slow 55 bpm, 12 beats",
+  "source": "self-made (numpy synthesis, this project)",
+  "source_url": "",
+  "license": "CC0 (self-made)"
+ },
+ {
+  "file": "heartbeat/04_selfmade_heartbeat_accelerating.wav",
+  "category": "heartbeat",
+  "duration": 17.98,
+  "description": "Self-made synth heartbeat accelerating 60->130 bpm (rising panic)",
+  "source": "self-made (numpy synthesis, this project)",
+  "source_url": "",
+  "license": "CC0 (self-made)"
+ },
+ {
+  "file": "heartbeat/05_selfmade_heartbeat_single_heavy.wav",
+  "category": "heartbeat",
+  "duration": 2.2,
+  "description": "Self-made single heavy heartbeat (sting)",
+  "source": "self-made (numpy synthesis, this project)",
+  "source_url": "",
+  "license": "CC0 (self-made)"
+ },
+ {
+  "file": "drone/01_Drone_007_A.wav",
+  "category": "drone",
+  "duration": 17.45,
+  "description": "Trailer drone in A#",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Drones",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Drones/Drone%20007%20%28A%23%29.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "drone/02_Drone_055_E.wav",
+  "category": "drone",
+  "duration": 27.08,
+  "description": "Trailer drone in E",
+  "source": "Sonniss #GameAudioGDC 2020 bundle - Federico Soler Fernandez - Effective Trailer Drones",
+  "source_url": "https://archive.org/download/sonniss-gdc-2020-game-audio-bundle-normalized/Federico%20Soler%20Fernandez%20-%20Effective%20Trailer%20Drones/Drone%20055%20%28E%29.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "drone/03_Middle_Eastern_Darkness_Drone_1.wav",
+  "category": "drone",
+  "duration": 29.73,
+  "description": "Middle-Eastern dark drone (ancient Near East mood)",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - SoundsArchaic - Middle Eastern Darkness",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/SoundsArchaic%20-%20Middle%20Eastern%20Darkness/Middle%20Eastern%20Darkness%20Drone%201.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "drone/04_Middle_Eastern_Darkness_Forgotton_6.wav",
+  "category": "drone",
+  "duration": 27.59,
+  "description": "Middle-Eastern \"forgotten\" ambience",
+  "source": "Sonniss #GameAudioGDC 2019 bundle - SoundsArchaic - Middle Eastern Darkness",
+  "source_url": "https://archive.org/download/sonniss-gdc-2019-game-audio-bundle-normalized/SoundsArchaic%20-%20Middle%20Eastern%20Darkness/Middle%20Eastern%20Darkness%20Forgotton%206.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "drone/05_Dark_Drone_Deep_Waves_Of_Darkness.wav",
+  "category": "drone",
+  "duration": 29.97,
+  "description": "Deep dark drone waves",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Systematic Sound - Tonal Elements Obscurum – Dark Drones",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Systematic%20Sound%20-%20Tonal%20Elements%20Obscurum%20%E2%80%93%20Dark%20Drones/Dark%20Drone%20Deep%20Waves%20Of%20Darkness.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "drone/06_DSGNDron_Mystery_Bells_JSE_CD.wav",
+  "category": "drone",
+  "duration": 29.95,
+  "description": "Mystery bells drone (opener)",
+  "source": "Sonniss #GameAudioGDC 2023 bundle - Justsoundeffects - Cinematic Drones",
+  "source_url": "https://archive.org/download/sonniss-gdc-2023-game-audio-bundle-normalized/Justsoundeffects%20-%20Cinematic%20Drones/DSGNDron_Mystery%20Bells_JSE_CD.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ },
+ {
+  "file": "drone/07_low_drone_001.wav",
+  "category": "drone",
+  "duration": 29.15,
+  "description": "Low cinematic drone",
+  "source": "Sonniss #GameAudioGDC 2016 bundle - 3maze -  Cinematic Drones",
+  "source_url": "https://archive.org/download/sonniss-gdc-2016-game-audio-bundle-normalized/3maze%20-%20%20Cinematic%20Drones/low_drone_001.flac",
+  "license": "Sonniss GDC Bundle EULA (royalty-free, commercial OK, no attribution required)"
+ }
+]

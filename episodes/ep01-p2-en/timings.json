@@ -1,0 +1,1077 @@
+{
+ "duration": 224.05,
+ "lines": [
+  {
+   "id": "L00",
+   "text": "Humanity entered the Iron Age only because bronze ran out completely.",
+   "section": "_open",
+   "start": 0.0,
+   "end": 3.45,
+   "chunks": [
+    {
+     "text": "Humanity entered the Iron Age only",
+     "start": 0.0,
+     "end": 1.745
+    },
+    {
+     "text": "because bronze ran out completely",
+     "start": 1.745,
+     "end": 3.45
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "_open"
+    }
+   ]
+  },
+  {
+   "id": "L01",
+   "text": "Three thousand three hundred years ago, whoever controlled bronze held the power of life and death on the battlefield.",
+   "section": "A Fatal Gap",
+   "start": 5.75,
+   "end": 11.015,
+   "chunks": [
+    {
+     "text": "Three thousand three",
+     "start": 5.75,
+     "end": 6.54
+    },
+    {
+     "text": "hundred years ago",
+     "start": 6.54,
+     "end": 7.473
+    },
+    {
+     "text": "whoever controlled bronze",
+     "start": 7.473,
+     "end": 8.581
+    },
+    {
+     "text": "held the power of life",
+     "start": 8.581,
+     "end": 9.629
+    },
+    {
+     "text": "and death on the battlefield",
+     "start": 9.629,
+     "end": 11.015
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "A Fatal Gap"
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "text": "Cyprus held endless mines of copper, yet pure copper was too soft and curled its edge against a shield.",
+   "section": "A Fatal Gap",
+   "start": 11.395,
+   "end": 16.529,
+   "chunks": [
+    {
+     "text": "Cyprus held endless mines of copper",
+     "start": 11.395,
+     "end": 13.395
+    },
+    {
+     "text": "yet pure copper was too soft",
+     "start": 13.395,
+     "end": 14.812
+    },
+    {
+     "text": "and curled its edge against a shield",
+     "start": 14.812,
+     "end": 16.529
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L03",
+   "text": "Smiths had to mix one part tin to ten parts copper in the furnace and pour it into stone molds for hard weapons.",
+   "section": "A Fatal Gap",
+   "start": 16.909,
+   "end": 22.506,
+   "chunks": [
+    {
+     "text": "Smiths had to mix one part tin to ten",
+     "start": 16.909,
+     "end": 18.777
+    },
+    {
+     "text": "parts copper in the furnace and pour",
+     "start": 18.777,
+     "end": 20.432
+    },
+    {
+     "text": "it into stone molds for hard weapons",
+     "start": 20.432,
+     "end": 22.506
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L04",
+   "text": "Egyptian pharaohs and Hittite kings fought constantly, their storerooms stacked with copper, lacking only that crucial ten percent of tin.",
+   "section": "A Fatal Gap",
+   "start": 22.886,
+   "end": 29.369,
+   "chunks": [
+    {
+     "text": "Egyptian pharaohs and Hittite",
+     "start": 22.886,
+     "end": 24.309
+    },
+    {
+     "text": "kings fought constantly",
+     "start": 24.309,
+     "end": 25.543
+    },
+    {
+     "text": "their storerooms stacked with copper",
+     "start": 25.543,
+     "end": 27.167
+    },
+    {
+     "text": "lacking only that crucial",
+     "start": 27.167,
+     "end": 28.265
+    },
+    {
+     "text": "ten percent of tin",
+     "start": 28.265,
+     "end": 29.369
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L05",
+   "text": "The hardest bronze swords, spears, and chariot wheel rims all depended on this small piece of silvery-gray metal.",
+   "section": "A Fatal Gap",
+   "start": 29.749,
+   "end": 35.429,
+   "chunks": [
+    {
+     "text": "The hardest bronze swords, spears",
+     "start": 29.749,
+     "end": 31.814
+    },
+    {
+     "text": "and chariot wheel rims all",
+     "start": 31.814,
+     "end": 33.004
+    },
+    {
+     "text": "depended on this small",
+     "start": 33.004,
+     "end": 34.064
+    },
+    {
+     "text": "piece of silvery-gray metal",
+     "start": 34.064,
+     "end": 35.429
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L06",
+   "text": "Search the entire eastern Mediterranean and you find no real tin mines; the nearest major deposits lay four thousand kilometers away in Central Asia.",
+   "section": "Crossing the Snowy Mountains",
+   "start": 37.729,
+   "end": 45.453,
+   "chunks": [
+    {
+     "text": "Search the entire eastern Mediterranean",
+     "start": 37.729,
+     "end": 39.61
+    },
+    {
+     "text": "and you find no real tin mines",
+     "start": 39.61,
+     "end": 41.527
+    },
+    {
+     "text": "the nearest major deposits",
+     "start": 41.527,
+     "end": 42.825
+    },
+    {
+     "text": "lay four thousand kilometers",
+     "start": 42.825,
+     "end": 44.241
+    },
+    {
+     "text": "away in Central Asia",
+     "start": 44.241,
+     "end": 45.453
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Crossing the Snowy Mountains"
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "text": "Deep in the mountains of Afghanistan and Uzbekistan, miners swung pickaxes to dig out tin ore and smelted it into ingots on the spot.",
+   "section": "Crossing the Snowy Mountains",
+   "start": 45.833,
+   "end": 52.575,
+   "chunks": [
+    {
+     "text": "Deep in the mountains",
+     "start": 45.833,
+     "end": 46.701
+    },
+    {
+     "text": "of Afghanistan and Uzbekistan",
+     "start": 46.701,
+     "end": 48.534
+    },
+    {
+     "text": "miners swung pickaxes to dig",
+     "start": 48.534,
+     "end": 49.962
+    },
+    {
+     "text": "out tin ore and smelted",
+     "start": 49.962,
+     "end": 51.141
+    },
+    {
+     "text": "it into ingots on the spot",
+     "start": 51.141,
+     "end": 52.575
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L08",
+   "text": "Caravans strapped heavy tin ingots onto donkeys and pushed through blizzards across the high mountain passes of the Pamirs.",
+   "section": "Crossing the Snowy Mountains",
+   "start": 52.955,
+   "end": 58.708,
+   "chunks": [
+    {
+     "text": "Caravans strapped heavy tin",
+     "start": 52.955,
+     "end": 54.3
+    },
+    {
+     "text": "ingots onto donkeys and pushed",
+     "start": 54.3,
+     "end": 55.86
+    },
+    {
+     "text": "through blizzards across the high",
+     "start": 55.86,
+     "end": 57.157
+    },
+    {
+     "text": "mountain passes of the Pamirs",
+     "start": 57.157,
+     "end": 58.708
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L09",
+   "text": "Donkey trains followed Mesopotamia westward, stopping and starting for over half a year while dodging bandits and wars along the way.",
+   "section": "Crossing the Snowy Mountains",
+   "start": 59.088,
+   "end": 65.629,
+   "chunks": [
+    {
+     "text": "Donkey trains followed",
+     "start": 59.088,
+     "end": 60.033
+    },
+    {
+     "text": "Mesopotamia westward",
+     "start": 60.033,
+     "end": 61.367
+    },
+    {
+     "text": "stopping and starting for over half",
+     "start": 61.367,
+     "end": 63.01
+    },
+    {
+     "text": "a year while dodging bandits",
+     "start": 63.01,
+     "end": 64.462
+    },
+    {
+     "text": "and wars along the way",
+     "start": 64.462,
+     "end": 65.629
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L10",
+   "text": "At every city-state checkpoint, tax officials weighed the loads on balance scales and rolled cylinder seals onto clay tablets to collect duty.",
+   "section": "Crossing the Snowy Mountains",
+   "start": 66.009,
+   "end": 73.103,
+   "chunks": [
+    {
+     "text": "At every city-state checkpoint",
+     "start": 66.009,
+     "end": 67.646
+    },
+    {
+     "text": "tax officials weighed the loads",
+     "start": 67.646,
+     "end": 69.075
+    },
+    {
+     "text": "on balance scales and rolled cylinder",
+     "start": 69.075,
+     "end": 70.896
+    },
+    {
+     "text": "seals onto clay tablets to collect duty",
+     "start": 70.896,
+     "end": 73.103
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L11",
+   "text": "Having survived the overland trek, caravans finally unloaded the tin ingots at Ugarit, the great port on the Syrian coast.",
+   "section": "Maritime Artery",
+   "start": 75.403,
+   "end": 81.718,
+   "chunks": [
+    {
+     "text": "Having survived the overland trek",
+     "start": 75.403,
+     "end": 77.083
+    },
+    {
+     "text": "caravans finally unloaded",
+     "start": 77.083,
+     "end": 78.488
+    },
+    {
+     "text": "the tin ingots at Ugarit",
+     "start": 78.488,
+     "end": 79.892
+    },
+    {
+     "text": "the great port on the Syrian coast",
+     "start": 79.892,
+     "end": 81.718
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Maritime Artery"
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "text": "Along the harbor docks, tin ingots from Central Asia and copper from Cyprus were loaded into ship holds at a one-to-ten ratio.",
+   "section": "Maritime Artery",
+   "start": 82.098,
+   "end": 88.366,
+   "chunks": [
+    {
+     "text": "Along the harbor docks",
+     "start": 82.098,
+     "end": 83.335
+    },
+    {
+     "text": "tin ingots from Central Asia",
+     "start": 83.335,
+     "end": 84.763
+    },
+    {
+     "text": "and copper from Cyprus were loaded",
+     "start": 84.763,
+     "end": 86.275
+    },
+    {
+     "text": "into ship holds at a one-to-ten ratio",
+     "start": 86.275,
+     "end": 88.366
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L13",
+   "text": "Around 1320 BC, a merchant ship carrying ten tons of copper and one ton of tin struck a reef off southern Turkey and sank.",
+   "section": "Maritime Artery",
+   "start": 88.746,
+   "end": 95.452,
+   "chunks": [
+    {
+     "text": "Around 1320 BC",
+     "start": 88.746,
+     "end": 90.529
+    },
+    {
+     "text": "a merchant ship carrying ten tons",
+     "start": 90.529,
+     "end": 92.077
+    },
+    {
+     "text": "of copper and one ton of tin struck",
+     "start": 92.077,
+     "end": 93.672
+    },
+    {
+     "text": "a reef off southern Turkey and sank",
+     "start": 93.672,
+     "end": 95.452
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L14",
+   "text": "Three thousand three hundred years later, sponge divers descended to the seabed and stumbled upon stacks of copper and tin ingots.",
+   "section": "Maritime Artery",
+   "start": 95.832,
+   "end": 102.021,
+   "chunks": [
+    {
+     "text": "Three thousand three",
+     "start": 95.832,
+     "end": 96.636
+    },
+    {
+     "text": "hundred years later",
+     "start": 96.636,
+     "end": 97.636
+    },
+    {
+     "text": "sponge divers descended",
+     "start": 97.636,
+     "end": 98.862
+    },
+    {
+     "text": "to the seabed and stumbled upon",
+     "start": 98.862,
+     "end": 100.315
+    },
+    {
+     "text": "stacks of copper and tin ingots",
+     "start": 100.315,
+     "end": 102.021
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L15",
+   "text": "This was the famous Uluburun shipwreck, carrying enough metal to forge ten thousand swords for a major army.",
+   "section": "Maritime Artery",
+   "start": 102.401,
+   "end": 107.821,
+   "chunks": [
+    {
+     "text": "This was the famous",
+     "start": 102.401,
+     "end": 103.234
+    },
+    {
+     "text": "Uluburun shipwreck",
+     "start": 103.234,
+     "end": 104.353
+    },
+    {
+     "text": "carrying enough metal to forge ten",
+     "start": 104.353,
+     "end": 106.067
+    },
+    {
+     "text": "thousand swords for a major army",
+     "start": 106.067,
+     "end": 107.821
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L16",
+   "text": "Tin ingots that landed safely went straight to palace workshops, where workers pumped bellows and stoked charcoal fires overnight to cast weapons.",
+   "section": "Clash of Chariots",
+   "start": 110.121,
+   "end": 117.182,
+   "chunks": [
+    {
+     "text": "Tin ingots that landed safely",
+     "start": 110.121,
+     "end": 111.539
+    },
+    {
+     "text": "went straight to palace workshops",
+     "start": 111.539,
+     "end": 113.23
+    },
+    {
+     "text": "where workers pumped bellows",
+     "start": 113.23,
+     "end": 114.432
+    },
+    {
+     "text": "and stoked charcoal fires",
+     "start": 114.432,
+     "end": 115.718
+    },
+    {
+     "text": "overnight to cast weapons",
+     "start": 115.718,
+     "end": 117.182
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Clash of Chariots"
+    }
+   ]
+  },
+  {
+   "id": "L17",
+   "text": "In 1274 BC, Egypt and the Hittites drew up battle lines at Kadesh in Syria, as five thousand chariots charged at full speed.",
+   "section": "Clash of Chariots",
+   "start": 117.562,
+   "end": 125.134,
+   "chunks": [
+    {
+     "text": "In 1274 BC",
+     "start": 117.562,
+     "end": 119.163
+    },
+    {
+     "text": "Egypt and the Hittites drew up",
+     "start": 119.163,
+     "end": 120.707
+    },
+    {
+     "text": "battle lines at Kadesh in Syria",
+     "start": 120.707,
+     "end": 122.529
+    },
+    {
+     "text": "as five thousand chariots",
+     "start": 122.529,
+     "end": 123.874
+    },
+    {
+     "text": "charged at full speed",
+     "start": 123.874,
+     "end": 125.134
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L18",
+   "text": "With bronze rims wrapping their wheels and soldiers raising bronze spears, this epic battle ran entirely on tin hauled from Central Asia.",
+   "section": "Clash of Chariots",
+   "start": 125.514,
+   "end": 132.315,
+   "chunks": [
+    {
+     "text": "With bronze rims wrapping their wheels",
+     "start": 125.514,
+     "end": 127.107
+    },
+    {
+     "text": "and soldiers raising bronze spears",
+     "start": 127.107,
+     "end": 129.06
+    },
+    {
+     "text": "this epic battle ran entirely",
+     "start": 129.06,
+     "end": 130.675
+    },
+    {
+     "text": "on tin hauled from Central Asia",
+     "start": 130.675,
+     "end": 132.315
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L19",
+   "text": "As long as this transnational tin route stayed open, eastern Mediterranean empires could keep forging weapons and winning wars.",
+   "section": "Clash of Chariots",
+   "start": 132.695,
+   "end": 139.194,
+   "chunks": [
+    {
+     "text": "As long as this transnational",
+     "start": 132.695,
+     "end": 134.059
+    },
+    {
+     "text": "tin route stayed open",
+     "start": 134.059,
+     "end": 135.357
+    },
+    {
+     "text": "eastern Mediterranean empires could",
+     "start": 135.357,
+     "end": 137.059
+    },
+    {
+     "text": "keep forging weapons and winning wars",
+     "start": 137.059,
+     "end": 139.194
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L20",
+   "text": "Yet by 1198 BC, severe drought and warfare struck together, snapping this lifeline almost overnight.",
+   "section": "Supply Collapse",
+   "start": 141.494,
+   "end": 147.698,
+   "chunks": [
+    {
+     "text": "Yet by 1198 BC",
+     "start": 141.494,
+     "end": 143.386
+    },
+    {
+     "text": "severe drought and warfare",
+     "start": 143.386,
+     "end": 144.66
+    },
+    {
+     "text": "struck together",
+     "start": 144.66,
+     "end": 145.553
+    },
+    {
+     "text": "snapping this lifeline",
+     "start": 145.553,
+     "end": 146.708
+    },
+    {
+     "text": "almost overnight",
+     "start": 146.708,
+     "end": 147.698
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "Supply Collapse"
+    }
+   ]
+  },
+  {
+   "id": "L21",
+   "text": "The river transit hub of Emar on the Euphrates burned to ruins, stranding donkey caravans from Central Asia mid-journey.",
+   "section": "Supply Collapse",
+   "start": 148.078,
+   "end": 154.055,
+   "chunks": [
+    {
+     "text": "The river transit hub of Emar",
+     "start": 148.078,
+     "end": 149.456
+    },
+    {
+     "text": "on the Euphrates burned to ruins",
+     "start": 149.456,
+     "end": 151.253
+    },
+    {
+     "text": "stranding donkey caravans",
+     "start": 151.253,
+     "end": 152.551
+    },
+    {
+     "text": "from Central Asia mid-journey",
+     "start": 152.551,
+     "end": 154.055
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L22",
+   "text": "Coastal Ugarit fell to enemy attackers next, its stone docks scorched to ash and sea shipping brought to a complete halt.",
+   "section": "Supply Collapse",
+   "start": 154.435,
+   "end": 160.334,
+   "chunks": [
+    {
+     "text": "Coastal Ugarit fell",
+     "start": 154.435,
+     "end": 155.439
+    },
+    {
+     "text": "to enemy attackers next",
+     "start": 155.439,
+     "end": 156.832
+    },
+    {
+     "text": "its stone docks scorched to ash and sea",
+     "start": 156.832,
+     "end": 158.678
+    },
+    {
+     "text": "shipping brought to a complete halt",
+     "start": 158.678,
+     "end": 160.334
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L23",
+   "text": "Inside the city, smiths dug deep pits beneath house floors and hastily buried more than seventy bronze axes and spearheads.",
+   "section": "Supply Collapse",
+   "start": 160.714,
+   "end": 167.005,
+   "chunks": [
+    {
+     "text": "Inside the city",
+     "start": 160.714,
+     "end": 161.699
+    },
+    {
+     "text": "smiths dug deep pits beneath house",
+     "start": 161.699,
+     "end": 163.374
+    },
+    {
+     "text": "floors and hastily buried more than",
+     "start": 163.374,
+     "end": 164.922
+    },
+    {
+     "text": "seventy bronze axes and spearheads",
+     "start": 164.922,
+     "end": 167.005
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L24",
+   "text": "Mycenaean palaces and the Hittite capital toppled one after another; with no buyers and no troops guarding the roads, the tin route died.",
+   "section": "Supply Collapse",
+   "start": 167.385,
+   "end": 174.297,
+   "chunks": [
+    {
+     "text": "Mycenaean palaces and the Hittite",
+     "start": 167.385,
+     "end": 168.978
+    },
+    {
+     "text": "capital toppled one after another",
+     "start": 168.978,
+     "end": 170.871
+    },
+    {
+     "text": "with no buyers and no",
+     "start": 170.871,
+     "end": 171.931
+    },
+    {
+     "text": "troops guarding the roads",
+     "start": 171.931,
+     "end": 173.264
+    },
+    {
+     "text": "the tin route died",
+     "start": 173.264,
+     "end": 174.297
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L25",
+   "text": "With no fresh tin arriving, smiths everywhere sifted through ashes for old tin scraps to melt down with salvaged copper.",
+   "section": "The Iron Age",
+   "start": 176.597,
+   "end": 182.479,
+   "chunks": [
+    {
+     "text": "With no fresh tin arriving",
+     "start": 176.597,
+     "end": 178.012
+    },
+    {
+     "text": "smiths everywhere sifted through",
+     "start": 178.012,
+     "end": 179.405
+    },
+    {
+     "text": "ashes for old tin scraps to melt",
+     "start": 179.405,
+     "end": 181.119
+    },
+    {
+     "text": "down with salvaged copper",
+     "start": 181.119,
+     "end": 182.479
+    }
+   ],
+   "quote": false,
+   "before": [
+    {
+     "kind": "section",
+     "text": "The Iron Age"
+    }
+   ]
+  },
+  {
+   "id": "L26",
+   "text": "Scrap bronze soon ran dry too, and furnaces inside the bronze workshops went cold one after another.",
+   "section": "The Iron Age",
+   "start": 182.859,
+   "end": 188.488,
+   "chunks": [
+    {
+     "text": "Scrap bronze soon ran dry too",
+     "start": 182.859,
+     "end": 184.842
+    },
+    {
+     "text": "and furnaces inside the bronze",
+     "start": 184.842,
+     "end": 186.389
+    },
+    {
+     "text": "workshops went cold one after another",
+     "start": 186.389,
+     "end": 188.488
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L27",
+   "text": "Driven to the wall, smiths began digging local iron ore, setting up bellows, and forcing iron to smelt under fierce heat.",
+   "section": "The Iron Age",
+   "start": 188.868,
+   "end": 194.974,
+   "chunks": [
+    {
+     "text": "Driven to the wall",
+     "start": 188.868,
+     "end": 189.826
+    },
+    {
+     "text": "smiths began digging local iron ore",
+     "start": 189.826,
+     "end": 191.76
+    },
+    {
+     "text": "setting up bellows",
+     "start": 191.76,
+     "end": 192.781
+    },
+    {
+     "text": "and forcing iron to smelt",
+     "start": 192.781,
+     "end": 194.043
+    },
+    {
+     "text": "under fierce heat",
+     "start": 194.043,
+     "end": 194.974
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L28",
+   "text": "Iron ore lay everywhere underfoot, freeing kingdoms from waiting on caravans thousands of kilometers away.",
+   "section": "The Iron Age",
+   "start": 195.354,
+   "end": 200.439,
+   "chunks": [
+    {
+     "text": "Iron ore lay everywhere underfoot",
+     "start": 195.354,
+     "end": 197.049
+    },
+    {
+     "text": "freeing kingdoms from waiting",
+     "start": 197.049,
+     "end": 198.322
+    },
+    {
+     "text": "on caravans thousands of kilometers away",
+     "start": 198.322,
+     "end": 200.439
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L29",
+   "text": "On the anvil, glowing iron bars were hammered blow by blow into sharp swords, replacing the old bronze blades in the corner.",
+   "section": "The Iron Age",
+   "start": 200.819,
+   "end": 207.146,
+   "chunks": [
+    {
+     "text": "On the anvil",
+     "start": 200.819,
+     "end": 201.53
+    },
+    {
+     "text": "glowing iron bars were hammered",
+     "start": 201.53,
+     "end": 203.042
+    },
+    {
+     "text": "blow by blow into sharp swords",
+     "start": 203.042,
+     "end": 205.006
+    },
+    {
+     "text": "replacing the old bronze",
+     "start": 205.006,
+     "end": 206.101
+    },
+    {
+     "text": "blades in the corner",
+     "start": 206.101,
+     "end": 207.146
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L30",
+   "text": "By the tenth century BC, wooden stalls in Greek markets stood piled high with iron sickles, iron plowshares, and iron axes.",
+   "section": "The Iron Age",
+   "start": 207.526,
+   "end": 214.296,
+   "chunks": [
+    {
+     "text": "By the tenth century BC",
+     "start": 207.526,
+     "end": 209.095
+    },
+    {
+     "text": "wooden stalls in Greek markets",
+     "start": 209.095,
+     "end": 210.619
+    },
+    {
+     "text": "stood piled high with iron sickles",
+     "start": 210.619,
+     "end": 212.417
+    },
+    {
+     "text": "iron plowshares, and iron axes",
+     "start": 212.417,
+     "end": 214.296
+    }
+   ],
+   "quote": false,
+   "before": []
+  },
+  {
+   "id": "L31",
+   "text": "When the tin route broke and furnaces died, abundant iron finally found its purpose. Who did these new iron weapons arm first? Find out next time.",
+   "section": "The Iron Age",
+   "start": 214.676,
+   "end": 223.05,
+   "chunks": [
+    {
+     "text": "When the tin route",
+     "start": 214.676,
+     "end": 215.401
+    },
+    {
+     "text": "broke and furnaces died",
+     "start": 215.401,
+     "end": 216.798
+    },
+    {
+     "text": "abundant iron finally",
+     "start": 216.798,
+     "end": 217.905
+    },
+    {
+     "text": "found its purpose",
+     "start": 217.905,
+     "end": 219.02
+    },
+    {
+     "text": "Who did these new",
+     "start": 219.02,
+     "end": 219.954
+    },
+    {
+     "text": "iron weapons arm first?",
+     "start": 219.954,
+     "end": 221.731
+    },
+    {
+     "text": "Find out next time",
+     "start": 221.731,
+     "end": 223.05
+    }
+   ],
+   "quote": false,
+   "before": []
+  }
+ ]
+}

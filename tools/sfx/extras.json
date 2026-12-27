@@ -1,0 +1,7 @@
+[
+{"file":"heartbeat/03_selfmade_heartbeat_slow_55bpm.wav","category":"heartbeat","duration":15.09,"description":"Self-made synth heartbeat, slow 55 bpm, 12 beats","source":"self-made (numpy synthesis, this project)","source_url":"","license":"CC0 (self-made)"}
+,
+{"file":"heartbeat/04_selfmade_heartbeat_accelerating.wav","category":"heartbeat","duration":17.98,"description":"Self-made synth heartbeat accelerating 60->130 bpm (rising panic)","source":"self-made (numpy synthesis, this project)","source_url":"","license":"CC0 (self-made)"}
+,
+{"file":"heartbeat/05_selfmade_heartbeat_single_heavy.wav","category":"heartbeat","duration":2.20,"description":"Self-made single heavy heartbeat (sting)","source":"self-made (numpy synthesis, this project)","source_url":"","license":"CC0 (self-made)"}
+]

@@ -1,0 +1,81 @@
+{
+ "lead": 0.6,
+ "end": 201.301,
+ "sfx": [
+  {
+   "t": 6.072,
+   "file": "impact/01_Boom_005.wav",
+   "gain": -14
+  },
+  {
+   "t": 33.629999999999995,
+   "file": "impact/01_Boom_005.wav",
+   "gain": -14
+  },
+  {
+   "t": 66.473,
+   "file": "impact/01_Boom_005.wav",
+   "gain": -14
+  },
+  {
+   "t": 94.648,
+   "file": "impact/01_Boom_005.wav",
+   "gain": -14
+  },
+  {
+   "t": 126.32900000000001,
+   "file": "impact/01_Boom_005.wav",
+   "gain": -14
+  },
+  {
+   "t": 163.926,
+   "file": "impact/01_Boom_005.wav",
+   "gain": -14
+  }
+ ],
+ "beds": [],
+ "music": [
+  {
+   "t0": 0,
+   "file": "extras/x_mystery_ShadowsAndDust_ScottBuckley.mp3",
+   "offset": 0,
+   "gain": 3
+  },
+  {
+   "t0": 35.43,
+   "file": "12_hopeful_AgeOfWonder_ScottBuckley.mp3",
+   "offset": 0,
+   "gain": -1
+  },
+  {
+   "t0": 68.27299999999998,
+   "file": "04_tension_Juggernaut_ScottBuckley.mp3",
+   "offset": 0,
+   "gain": -1
+  },
+  {
+   "t0": 96.548,
+   "file": "05_tension_TheEncounter_ScottBuckley.mp3",
+   "offset": 20,
+   "gain": 0
+  },
+  {
+   "t0": 128.129,
+   "file": "10_aftermath_MemoriesOfStone_ScottBuckley.mp3",
+   "offset": 0,
+   "gain": 0
+  },
+  {
+   "t0": 165.726,
+   "file": "11_aftermath_TheFall_ScottBuckley.mp3",
+   "offset": 45,
+   "gain": -1
+  }
+ ],
+ "reveals": [],
+ "cuts": [],
+ "swell": [
+  7,
+  9
+ ]
+}
